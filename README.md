@@ -2,7 +2,7 @@
 
 > Fatos do concurso da PRF compilados de **fontes primárias** (Diário Oficial da União, editais e PDFs oficiais do Cebraspe/CESPE) e atualizados automaticamente: um robô do [Escuta Policial](https://escutapolicial.com.br/dados/) lê o DOU a cada ~20 minutos e este repositório é espelhado a cada varredura do Radar (5x por dia).
 
-**🌡️ Termômetro do Edital PRF em 30/11/2026: `60/100` - aquecendo forte** · fase oficial: pre-edital · [metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/)
+**🌡️ Termômetro do Edital PRF em 02/12/2026: `31/100` - em aquecimento** · fase oficial: pre-edital · [metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/)
 
 - **Licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)**: copie, republique e adapte (inclusive comercialmente), **citando "Escuta Policial" com link** para https://escutapolicial.com.br/dados/.
 - Nenhum número entra sem ato oficial: célula sem fonte fica vazia - preferimos a lacuna ao chute.
@@ -156,6 +156,8 @@ A prova da PRF 2021 teve 120 itens: Trânsito com 30 (25%) e Português com 18 (
 
 | data | score | fase_oficial | noticias_30d |
 | --- | --- | --- | --- |
+| 2026-12-02 | 31 | pre-edital | 9 |
+| 2026-12-01 | 60 | pre-edital | 33 |
 | 2026-11-30 | 60 | pre-edital | 33 |
 | 2026-11-29 | 58 | pre-edital | 30 |
 | 2026-11-28 | 60 | pre-edital | 32 |
@@ -168,8 +170,6 @@ A prova da PRF 2021 teve 120 itens: Trânsito com 30 (25%) e Português com 18 (
 | 2026-11-21 | 54 | pre-edital | 27 |
 | 2026-11-20 | 54 | pre-edital | 27 |
 | 2026-11-19 | 54 | pre-edital | 27 |
-| 2026-11-18 | 54 | pre-edital | 27 |
-| 2026-11-17 | 53 | pre-edital | 26 |
 
 *Últimos 14 dias - a série completa, um ponto por dia (calendário de Brasília), está no [CSV](datasets/termometro-edital-prf.csv)/[JSON](datasets/termometro-edital-prf.json). Fórmula pública e determinística na [página da metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/).*
 
@@ -359,7 +359,7 @@ Existe limite de idade para a PRF? Teste sua situação na posse em 30 segundos 
 
 ## [Notas de corte do concurso PRF 2021: objetiva e final, por lista](https://escutapolicial.com.br/dados/notas-de-corte-prf-2021/)
 
-Nota de corte PRF 2021: 73,0 foi o corte da objetiva na ampla; 83,0 foi o menor resultado final entre convocados ao TAF. Compare as fases e treine Cebraspe.
+Entenda por que o corte PRF 2021 foi 73 na objetiva e 83 no TAF. Veja Ampla, Negros e PcD e simule agora se sua nota passaria nos mínimos por bloco.
 
 | lista | fase | candidatos | nota_minima | nota_maxima | pontuacao_maxima_da_fase |
 | --- | --- | --- | --- | --- | --- |
