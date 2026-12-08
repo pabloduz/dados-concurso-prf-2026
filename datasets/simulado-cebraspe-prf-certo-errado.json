@@ -1,0 +1,56 @@
+{
+  "dataset": "Simulado Cebraspe PRF (Certo ou Errado) — 15 Itens e Regra +1/−1/0",
+  "url": "https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/",
+  "atualizadoEm": "2026-12-06",
+  "licenca": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
+  "citacao": "Escuta Policial - PRF em Números. \"Simulado Cebraspe PRF (Certo ou Errado) — 15 Itens e Regra +1/−1/0\". Disponível em: https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
+  "fontes": [
+    "Edital nº 1 — PRF, de 18 de janeiro de 2021 (Cebraspe — regra +1/−1/0 no subitem 9.12.2 e mínimos no 9.12.4): https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF",
+    "Edital Concurso PRF nº 11/2021 (corte de 73,00 pontos na ampla concorrência para discursiva): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/ED_11_PRF_2021_FINAL_OBJETIVA_PROV_DISCURSIVA.PDF",
+    "Edital nº 01/2014-PRF (Agente Administrativo — Nível Médio · Sem TAF, 60 questões): https://www.gov.br/mj/pt-br/assuntos/noticias/publicado-edital-para-concurso-da-policia-rodoviaria-federal/edital.pdf"
+  ],
+  "colunas": [
+    "bloco_ou_cargo",
+    "total_itens",
+    "minimo_eliminatorio",
+    "composicao_disciplinas",
+    "fonte_primaria"
+  ],
+  "linhas": [
+    [
+      "Bloco I (Policial 2021)",
+      "55 itens",
+      "15,00 pts",
+      "Português (18), Estrangeira (8), Informática (7), RLM (6), Ética (6), Física (5), Geopolítica (5)",
+      "Edital nº 1/2021-PRF (subitem 9.12.4)"
+    ],
+    [
+      "Bloco II (Policial 2021)",
+      "30 itens",
+      "10,00 pts",
+      "Legislação de Trânsito: CTB (Lei 9.503/1997) e Resoluções CONTRAN",
+      "Edital nº 1/2021-PRF (subitem 9.12.4)"
+    ],
+    [
+      "Bloco III (Policial 2021)",
+      "35 itens",
+      "10,00 pts",
+      "Administrativo (7), Constitucional (7), Leg. Especial (6), Penal (5), Proc. Penal (5), DH (5)",
+      "Edital nº 1/2021-PRF (subitem 9.12.4)"
+    ],
+    [
+      "Conjunto Objetiva (Policial 2021)",
+      "120 itens",
+      "50,00 pts",
+      "Regra +1,00 (certo), −1,00 (errado), 0,00 (em branco); corte ampla = 73,00 pts",
+      "Edital nº 1/2021-PRF e Edital nº 11/2021-PRF"
+    ],
+    [
+      "Agente Administrativo (2014 · Sem TAF)",
+      "60 questões",
+      "27,00 / 90 pts",
+      "Nível Médio · Sem TAF: Básicas peso 1/2 (36 pts) + 6 Específicas peso 1,5 (54 pts)",
+      "Edital nº 01/2014-PRF (item 9.5, FUNCAB)"
+    ]
+  ]
+}

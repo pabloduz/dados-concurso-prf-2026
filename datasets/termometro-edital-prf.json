@@ -1,7 +1,7 @@
 {
   "dataset": "Termômetro do Edital PRF - índice diário de aquecimento (0-100)",
   "url": "https://escutapolicial.com.br/dados/termometro-edital-prf/",
-  "atualizadoEm": "2026-11-04",
+  "atualizadoEm": "2026-12-06",
   "licenca": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
   "citacao": "Escuta Policial - PRF em Números. \"Termômetro do Edital PRF - índice diário de aquecimento (0-100)\". Disponível em: https://escutapolicial.com.br/dados/termometro-edital-prf/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
   "fontes": [
@@ -486,27 +486,39 @@
     ],
     [
       "2026-12-02",
-      31,
+      45,
       "pre-edital",
       9
     ],
     [
       "2026-12-03",
-      31,
+      50,
       "pre-edital",
       9
     ],
     [
       "2026-12-04",
-      33,
+      58,
       "pre-edital",
       10
     ],
     [
       "2026-12-05",
-      31,
+      58,
+      "pre-edital",
+      10
+    ],
+    [
+      "2026-12-06",
+      56,
       "pre-edital",
       9
+    ],
+    [
+      "2026-12-07",
+      55,
+      "pre-edital",
+      8
     ]
   ]
 }

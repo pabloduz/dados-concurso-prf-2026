@@ -2,7 +2,7 @@
 
 > Fatos do concurso da PRF compilados de **fontes primárias** (Diário Oficial da União, editais e PDFs oficiais do Cebraspe/CESPE) e atualizados automaticamente: um robô do [Escuta Policial](https://escutapolicial.com.br/dados/) lê o DOU a cada ~20 minutos e este repositório é espelhado a cada varredura do Radar (5x por dia).
 
-**🌡️ Termômetro do Edital PRF em 05/12/2026: `31/100` - em aquecimento** · fase oficial: pre-edital · [metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/)
+**🌡️ Termômetro do Edital PRF em 07/12/2026: `55/100` - aquecendo forte** · fase oficial: pre-edital · [metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/)
 
 - **Licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)**: copie, republique e adapte (inclusive comercialmente), **citando "Escuta Policial" com link** para https://escutapolicial.com.br/dados/.
 - Nenhum número entra sem ato oficial: célula sem fonte fica vazia - preferimos a lacuna ao chute.
@@ -31,6 +31,8 @@
 | Fiscalização da PRF: pessoas, veículos e testes de alcoolemia, 2011-2025 | [CSV](datasets/fiscalizacao-prf-numeros.csv) · [JSON](datasets/fiscalizacao-prf-numeros.json) | [escutapolicial.com.br/dados/fiscalizacao-prf-numeros/](https://escutapolicial.com.br/dados/fiscalizacao-prf-numeros/) |
 | Convocações e Excedentes PRF — Simulador de Chamadas e Turmas do CFP | [CSV](datasets/convocacoes-e-excedentes-prf.csv) · [JSON](datasets/convocacoes-e-excedentes-prf.json) | [escutapolicial.com.br/dados/convocacoes-e-excedentes-prf/](https://escutapolicial.com.br/dados/convocacoes-e-excedentes-prf/) |
 | Prova Discursiva PRF (Cebraspe) — Calculadora de Nota de Redação e Erros | [CSV](datasets/calculadora-discursiva-prf.csv) · [JSON](datasets/calculadora-discursiva-prf.json) | [escutapolicial.com.br/dados/calculadora-discursiva-prf/](https://escutapolicial.com.br/dados/calculadora-discursiva-prf/) |
+| Simulado Cebraspe PRF (Certo ou Errado) — 15 Itens e Regra +1/−1/0 | [CSV](datasets/simulado-cebraspe-prf-certo-errado.csv) · [JSON](datasets/simulado-cebraspe-prf-certo-errado.json) | [escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/](https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/) |
+| Cargos Vagos na PRF (2025–2026) — Série Mensal PEP/MGI | [CSV](datasets/cargos-vagos-prf.csv) · [JSON](datasets/cargos-vagos-prf.json) | [escutapolicial.com.br/dados/cargos-vagos-prf/](https://escutapolicial.com.br/dados/cargos-vagos-prf/) |
 | Quem as IAs citam para estudar para a PRF (monitor mensal) | [CSV](datasets/presenca-ia.csv) · [JSON](datasets/presenca-ia.json) | [escutapolicial.com.br/dados/presenca-ia/](https://escutapolicial.com.br/dados/presenca-ia/) |
 
 ## [Nomeações e posses da PRF 2021 por turma do CFP](https://escutapolicial.com.br/dados/nomeacoes-prf-2021-por-turma/)
@@ -92,8 +94,9 @@ Quanto tempo da autorização ao edital da PRF? Ele saiu 26 dias após a autoriz
 - Edital nº 1 — DPRF 2013, CESPE/UnB (cespe.unb.br/concursos/dprf_13)
 - Demanda oficial de candidatos, CESPE/UnB, 02/08/2013: http://www.cespe.unb.br/concursos/DPRF_13/arquivos/DEMANDA_DPRF_13.PDF (109.769 inscritos, 1.000 vagas, demanda 109,77)
 - Pedido de 533 vagas (269 policial + 264 administrativo) noticiado a partir de ofício da PRF ao MGI; verificado em fontes públicas em 14/07/2026
-- Prorrogação da validade do concurso 2021 até 21/12/2026 por decisão judicial (Editais PRF nº 118/2025 e 119/2026)
-- Sentença da 3ª Vara Federal/SE, ACP 0024733-88.2025.4.05.8500, de 14/08/2026, que extinguiu a ação e revogou as tutelas de prorrogação após o STF julgar o RE 1.582.415 (cópia publicada em magistrarcursos.com.br); conferida em 07/11/2026
+- Sentença da 3ª Vara Federal/SE, ACP 0024733-88.2025.4.05.8500, de 14/08/2026, que extinguiu a ação e revogou as tutelas de prorrogação do certame 2021 após o STF julgar o RE 1.582.415
+- Emenda Constitucional nº 142, de 3 de dezembro de 2026 (PEC da Segurança Pública): https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm
+- Medida Provisória nº 1.405, de 3 de dezembro de 2026 (DOU de 04/12/2026 — cria o Ministério da Segurança Pública e 1.000 cargos de Policial Rodoviário Federal): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm
 
 ## [Concorrência e abstenção do concurso PRF (2013-2021)](https://escutapolicial.com.br/dados/concorrencia-prf/)
 
@@ -152,14 +155,16 @@ A prova da PRF 2021 teve 120 itens: Trânsito com 30 (25%) e Português com 18 (
 
 ## 🌡️ [Termômetro do Edital PRF - índice diário de aquecimento (0-100)](https://escutapolicial.com.br/dados/termometro-edital-prf/)
 
-Índice diário (0-100) de aquecimento do edital da PRF: fase oficial no DOU + sinal de notícias dos últimos 30 dias, com metodologia pública, série histórica e download CSV/JSON. O valor do dia está na própria página.
+Índice diário (0-100) de aquecimento do edital da PRF: fase oficial no DOU + marcos documentais verificados (EC 142, MP 1.405, MGI) + pulso de notícias 30d, com metodologia pública e download CSV/JSON.
 
 | data | score | fase_oficial | noticias_30d |
 | --- | --- | --- | --- |
-| 2026-12-05 | 31 | pre-edital | 9 |
-| 2026-12-04 | 33 | pre-edital | 10 |
-| 2026-12-03 | 31 | pre-edital | 9 |
-| 2026-12-02 | 31 | pre-edital | 9 |
+| 2026-12-07 | 55 | pre-edital | 8 |
+| 2026-12-06 | 56 | pre-edital | 9 |
+| 2026-12-05 | 58 | pre-edital | 10 |
+| 2026-12-04 | 58 | pre-edital | 10 |
+| 2026-12-03 | 50 | pre-edital | 9 |
+| 2026-12-02 | 45 | pre-edital | 9 |
 | 2026-12-01 | 60 | pre-edital | 33 |
 | 2026-11-30 | 60 | pre-edital | 33 |
 | 2026-11-29 | 58 | pre-edital | 30 |
@@ -168,8 +173,6 @@ A prova da PRF 2021 teve 120 itens: Trânsito com 30 (25%) e Português com 18 (
 | 2026-11-26 | 58 | pre-edital | 30 |
 | 2026-11-25 | 57 | pre-edital | 29 |
 | 2026-11-24 | 57 | pre-edital | 29 |
-| 2026-11-23 | 57 | pre-edital | 29 |
-| 2026-11-22 | 54 | pre-edital | 27 |
 
 *Últimos 14 dias - a série completa, um ponto por dia (calendário de Brasília), está no [CSV](datasets/termometro-edital-prf.csv)/[JSON](datasets/termometro-edital-prf.json). Fórmula pública e determinística na [página da metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/).*
 
@@ -611,6 +614,63 @@ Calcule sua nota líquida na redação da PRF com a fórmula oficial do Cebraspe
 - Edital nº 1 — PRF, de 18 de janeiro de 2021 (Cebraspe), seção 10 (Da Prova Discursiva, subitens 10.1 a 10.7.6): https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF
 - Edital Concurso PRF nº 11, de 27 de maio de 2021 (resultado provisório na prova discursiva): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/ED_11_PRF_2021_FINAL_OBJETIVA_PROV_DISCURSIVA.PDF
 - Edital Concurso PRF nº 12, de 2021 (resultado final na prova discursiva e convocação para o TAF): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/ED_12_PRF_2021_FINAL_DISCURSIVA_CONV_TAF_FIP_MATRCULA.PDF
+
+## [Simulado Cebraspe PRF (Certo ou Errado) — 15 Itens e Regra +1/−1/0](https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/)
+
+Simulado interativo Certo ou Errado da PRF no padrão Cebraspe (+1/−1/0): 15 itens inéditos por bloco, modo Policial e Administrativo (Nível Médio · Sem TAF).
+
+| bloco_ou_cargo | total_itens | minimo_eliminatorio | composicao_disciplinas | fonte_primaria |
+| --- | --- | --- | --- | --- |
+| Bloco I (Policial 2021) | 55 itens | 15,00 pts | Português (18), Estrangeira (8), Informática (7), RLM (6), Ética (6), Física (5), Geopolítica (5) | Edital nº 1/2021-PRF (subitem 9.12.4) |
+| Bloco II (Policial 2021) | 30 itens | 10,00 pts | Legislação de Trânsito: CTB (Lei 9.503/1997) e Resoluções CONTRAN | Edital nº 1/2021-PRF (subitem 9.12.4) |
+| Bloco III (Policial 2021) | 35 itens | 10,00 pts | Administrativo (7), Constitucional (7), Leg. Especial (6), Penal (5), Proc. Penal (5), DH (5) | Edital nº 1/2021-PRF (subitem 9.12.4) |
+| Conjunto Objetiva (Policial 2021) | 120 itens | 50,00 pts | Regra +1,00 (certo), −1,00 (errado), 0,00 (em branco); corte ampla = 73,00 pts | Edital nº 1/2021-PRF e Edital nº 11/2021-PRF |
+| Agente Administrativo (2014 · Sem TAF) | 60 questões | 27,00 / 90 pts | Nível Médio · Sem TAF: Básicas peso 1/2 (36 pts) + 6 Específicas peso 1,5 (54 pts) | Edital nº 01/2014-PRF (item 9.5, FUNCAB) |
+
+
+**Fontes primárias:**
+
+- Edital nº 1 — PRF, de 18 de janeiro de 2021 (Cebraspe — regra +1/−1/0 no subitem 9.12.2 e mínimos no 9.12.4): https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF
+- Edital Concurso PRF nº 11/2021 (corte de 73,00 pontos na ampla concorrência para discursiva): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/ED_11_PRF_2021_FINAL_OBJETIVA_PROV_DISCURSIVA.PDF
+- Edital nº 01/2014-PRF (Agente Administrativo — Nível Médio · Sem TAF, 60 questões): https://www.gov.br/mj/pt-br/assuntos/noticias/publicado-edital-para-concurso-da-policia-rodoviaria-federal/edital.pdf
+
+## [Cargos Vagos na PRF (2025–2026) — Série Mensal PEP/MGI](https://escutapolicial.com.br/dados/cargos-vagos-prf/)
+
+Série mensal oficial PEP/MGI (SIAPE) com 499 cargos vagos de Policial e 276 de Agente Administrativo em out/2026, além da MP nº 1.405.
+
+| mes_referencia | policial_aprovada | policial_ocupada | policial_vaga | policial_pct_vaga | admin_aprovada | admin_ocupada | admin_vaga | admin_pct_vaga | outros_pecprf_vaga | total_orgao_vaga | fonte_ods |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2025-01 | 13077 | 12404 | 673 | 5.1 | 545 | 301 | 244 | 44.8 | 108 | 1025 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/CargosVagosVacancias_202501.ods |
+| 2025-02 | 13077 | 12378 | 699 | 5.3 | 545 | 301 | 244 | 44.8 | 108 | 1051 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/CargosVagosVacancias_202502.ods |
+| 2025-03 | 13077 | 12354 | 723 | 5.5 | 545 | 297 | 248 | 45.5 | 108 | 1079 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/CargosVagosVacancias_202503.ods |
+| 2025-04 | 13077 | 12325 | 752 | 5.8 | 545 | 295 | 250 | 45.9 | 108 | 1141 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/CargosVagosVacancias_202504.ods |
+| 2025-05 | 13077 | 12304 | 773 | 5.9 | 545 | 295 | 250 | 45.9 | 139 | 1162 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/CargosVagosVacancias_202505.ods |
+| 2025-06 | 13077 | 12281 | 796 | 6.1 | 545 | 291 | 254 | 46.6 | 108 | 1158 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/CargosVagosVacancias_202506.ods |
+| 2025-07 | 13077 | 12786 | 291 | 2.2 | 545 | 291 | 254 | 46.6 | 108 | 653 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/CargosVagosVacancias_202507.ods |
+| 2025-08 | 13077 | 12774 | 303 | 2.3 | 545 | 291 | 254 | 46.6 | 109 | 666 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/cargosvagosvacancias_202508.ods |
+| 2025-09 | 13077 | 12755 | 322 | 2.5 | 545 | 287 | 258 | 47.3 | 79 | 689 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/cargosvagosvacancias_202509.ods |
+| 2025-10 | 13077 | 12726 | 351 | 2.7 | 545 | 283 | 262 | 48.1 | 109 | 722 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/cargosvagosvacancias_202510.ods |
+| 2025-11 | 13077 | 12700 | 377 | 2.9 | 545 | 283 | 262 | 48.1 | 109 | 748 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/CargosVagosVacancias_202511.ods |
+| 2025-12 | 13077 | 12643 | 434 | 3.3 | 545 | 282 | 263 | 48.3 | 109 | 806 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2025/cargosvagosvacancias_202512.ods |
+| 2026-01 | 13097 | 12876 | 221 | 1.7 | 545 | 282 | 263 | 48.3 | 109 | 593 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2026/CargosVagosVacancias_202601.ods |
+| 2026-02 | 13097 | 12860 | 237 | 1.8 | 545 | 281 | 264 | 48.4 | 109 | 610 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2026/CargosVagosVacancias_202602.ods |
+| 2026-03 | 13097 | 12840 | 257 | 2 | 545 | 281 | 264 | 48.4 | 103 | 624 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2026/CargosVagosVacancias_202603.ods |
+| 2026-04 | 13097 | 12828 | 269 | 2.1 | 545 | 281 | 264 | 48.4 | 103 | 636 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2026/CargosVagosVacancias_202604.ods |
+| 2026-05 | 13097 | 12812 | 285 | 2.2 | 545 | 279 | 266 | 48.8 | 90 | 641 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2026/CargosVagosVacancias_202605.ods |
+| 2026-06 | 13097 | 12777 | 320 | 2.4 | 545 | 274 | 271 | 49.7 | 90 | 681 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2026/CargosVagosVacancias_202606.ods |
+| 2026-07 | 13097 | 12725 | 372 | 2.8 | 545 | 272 | 273 | 50.1 | 90 | 735 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2026/CargosVagosVacancias_202607.ods |
+| 2026-08 | 13097 | 12690 | 407 | 3.1 | 545 | 272 | 273 | 50.1 | 90 | 770 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2026/CargosVagosVacancias_202608.ods |
+| 2026-09 | 13097 | 12653 | 444 | 3.4 | 545 | 272 | 273 | 50.1 | 90 | 807 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2026/CargosVagosVacancias_202609.ods |
+| 2026-10 | 13097 | 12598 | 499 | 3.8 | 545 | 269 | 276 | 50.6 | 90 | 865 | https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/2026/CargosVagosVacancias_202610.ods |
+
+
+**Fontes primárias:**
+
+- Repositório de Dados Abertos MGI/SEGRT — Cargos Vagos e Vacâncias (órgão 30802, arquivos ODS 2025–2026): https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/
+- Painel Estatístico de Pessoal (PEP) do Ministério da Gestão e da Inovação em Serviços Públicos: https://www.gov.br/servidor/pt-br/observatorio-de-pessoal-govbr/painel-estatistico-de-pessoal
+- Medida Provisória nº 1.405, de 3 de dezembro de 2026 (cria 1.000 cargos de Policial Rodoviário Federal): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm
+- Lei nº 9.654/1998 (Carreira de Policial Rodoviário Federal): https://www.planalto.gov.br/ccivil_03/leis/l9654.htm
+- Lei nº 11.095/2005 (Plano Especial de Cargos da Polícia Rodoviária Federal — PECPRF): https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11095.htm
 
 ## [Quem as IAs citam para estudar para a PRF (monitor mensal)](https://escutapolicial.com.br/dados/presenca-ia/)
 
