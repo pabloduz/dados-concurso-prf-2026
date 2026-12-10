@@ -1,0 +1,95 @@
+{
+  "dataset": "PRF x PF x Polícia Penal Federal: comparativo de cargos, salário e etapas",
+  "url": "https://escutapolicial.com.br/dados/prf-x-pf-x-ppf/",
+  "atualizadoEm": "2026-12-09",
+  "licenca": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
+  "citacao": "Escuta Policial - PRF em Números. \"PRF x PF x Polícia Penal Federal: comparativo de cargos, salário e etapas\". Disponível em: https://escutapolicial.com.br/dados/prf-x-pf-x-ppf/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
+  "fontes": [
+    "Medida Provisória nº 1.405, de 3 de dezembro de 2026 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm",
+    "Lei nº 14.875, de 31 de maio de 2024, anexos de subsídio (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14875.htm",
+    "Edital nº 1/2021 da PRF (Cebraspe, consultado em 09/12/2026): https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF",
+    "Demanda de candidatos por vaga, PRF 2021 (Cebraspe, consultado em 09/12/2026): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/PRF_21____DEMANDA_CANDIDATOS_POR_VAGA.PDF",
+    "Edital nº 1/2025 da PF (Cebraspe, consultado em 09/12/2026): https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/Ed_1_PF_25_Abertura.pdf",
+    "Demanda de candidatos por vaga, PF 2025 (Cebraspe, consultado em 09/12/2026): https://cdn.cebraspe.org.br/concursos/pf_25/arquivos/DEMANDA%20CANDIDATOS%20POR%20VAGA%20-%20ATUALIZADO.pdf",
+    "Edital nº 1/2020 do Depen (gov.br, consultado em 09/12/2026): https://www.gov.br/senappen/pt-br/acesso-a-informacao/servidores/concursos-publicos/arquivos/edital-concurso-depen-2020.pdf/@@download/file"
+  ],
+  "colunas": [
+    "atributo",
+    "prf",
+    "pf",
+    "ppf",
+    "fonte"
+  ],
+  "linhas": [
+    [
+      "Cargos criados pela MP nº 1.405/2026",
+      "1.000 (Policial Rodoviário Federal)",
+      "600 (Agente 290, Perito Criminal 165, Escrivão 100, Delegado 35, Papiloscopista 10)",
+      "500 (Policial Penal Federal 400 e Especialista Federal em Assistência à Execução Penal 100)",
+      "MP nº 1.405/2026, Anexo, parte b"
+    ],
+    [
+      "Atividade do art. 144 que o novo Ministério da Segurança Pública executa por meio do órgão (art. 45-A da Lei nº 14.600/2023, na redação da MP)",
+      "Inciso IV: art. 144, § 2º e § 2º-A, por meio da polícia rodoviária federal",
+      "Inciso III: art. 144, § 1º, por meio da polícia federal",
+      "Inciso XXI: art. 144, § 5º-A, e art. 144-B, por meio da polícia penal federal",
+      "MP nº 1.405/2026, art. 1º"
+    ],
+    [
+      "Escolaridade exigida",
+      "Superior, graduação em qualquer área (Edital nº 1/2021, item 2.1)",
+      "Superior. Agente: qualquer graduação. Delegado: bacharel em Direito e 3 anos de atividade jurídica ou policial (Edital nº 1/2025, item 2)",
+      "Superior, em nível de graduação (Lei nº 14.875/2024, art. 65). O Agente Federal de Execução Penal do edital de 2020 exigia nível médio",
+      "Editais nº 1/2021-PRF, nº 1/2025-PF e nº 1/2020-Depen; Lei nº 14.875/2024"
+    ],
+    [
+      "Subsídio inicial desde 1º/05/2026",
+      "R$ 12.253,84 (Terceira Classe, Padrão I)",
+      "R$ 14.710,10 (3ª Classe: Agente, Escrivão e Papiloscopista); R$ 27.831,70 (3ª Categoria: Delegado e Perito Criminal)",
+      "R$ 9.100,00 (Terceira Classe, Padrão I)",
+      "Lei nº 14.875/2024, Anexos XXVII (PRF), XXVI (PF) e XXXII (PPF)"
+    ],
+    [
+      "Último edital de abertura",
+      "Edital nº 1, de 18/01/2021",
+      "Edital nº 1 - PF - Policial, de 20/05/2025",
+      "Edital nº 1, de 04/05/2020 (Depen)",
+      "DOU e Cebraspe"
+    ],
+    [
+      "Banca",
+      "Cebraspe",
+      "Cebraspe",
+      "Cebraspe",
+      "Preâmbulo e item 1.1 de cada edital"
+    ],
+    [
+      "Vagas imediatas no edital",
+      "1.500",
+      "1.000",
+      "309 (294 Agente Federal de Execução Penal e 15 Especialista Federal)",
+      "Demanda de candidatos por vaga (Cebraspe) e Edital nº 1/2020-Depen"
+    ],
+    [
+      "Inscritos no último concurso",
+      "304.330",
+      "218.821",
+      "n/d (não confirmado em fonte primária)",
+      "Demanda de candidatos por vaga, Cebraspe"
+    ],
+    [
+      "Candidatos por vaga (inscritos ÷ vagas, calculado)",
+      "202,9",
+      "218,8",
+      "n/d",
+      "Calculado: 304.330 ÷ 1.500 (PRF 2021) e 218.821 ÷ 1.000 (PF 2025)"
+    ],
+    [
+      "Etapas (resumo)",
+      "1ª etapa: objetiva e discursiva, TAF, psicológica, documentos, saúde, títulos; investigação social ao longo do concurso. 2ª etapa: Curso de Formação Policial na UniPRF (Florianópolis/SC)",
+      "1ª etapa: objetiva, discursiva, TAF, médica, oral (só Delegado), psicológica, títulos (Delegado e Perito), investigação social. 2ª etapa: Curso de Formação Profissional na Academia Nacional de Polícia (DF)",
+      "1ª etapa (edital 2020): objetivas, discursiva, TAF, saúde, psicológica, investigação social. 2ª etapa: curso de formação profissional (CFP)",
+      "Editais nº 1/2021-PRF (item 1.3), nº 1/2025-PF (item 1.2) e nº 1/2020-Depen (item 1.3)"
+    ]
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "dataset": "Matérias em comum entre PRF 2021 e PF 2025",
+  "url": "https://escutapolicial.com.br/dados/materias-em-comum-prf-pf/",
+  "atualizadoEm": "2026-12-09",
+  "licenca": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
+  "citacao": "Escuta Policial - PRF em Números. \"Matérias em comum entre PRF 2021 e PF 2025\". Disponível em: https://escutapolicial.com.br/dados/materias-em-comum-prf-pf/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
+  "fontes": [
+    "PRF 2021, Cebraspe · Edital nº 1/2021: https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF",
+    "PF 2025, Cebraspe · Edital nº 1/2025: https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/edital/carreira-policial-2025/editais/edital-no-1_2025-dgp-pf.pdf",
+    "Modelos de edital do Verticalizador do Escuta Policial: https://escutapolicial.com.br/verticalizador-de-edital/modelos.json",
+    "Catálogo de aulas em áudio do Escuta Policial: https://escutapolicial.com.br/aulas/aulas-index.json"
+  ],
+  "colunas": [
+    "disciplina",
+    "materia_prf",
+    "materia_pf",
+    "aulas_audio_prf",
+    "minutos_audio_prf",
+    "aulas_audio_pf",
+    "minutos_audio_pf",
+    "hub_aulas"
+  ],
+  "linhas": [
+    [
+      "Língua Portuguesa",
+      "Língua Portuguesa",
+      "Língua Portuguesa",
+      6,
+      74,
+      6,
+      74,
+      "https://escutapolicial.com.br/aulas/portugues/"
+    ],
+    [
+      "Raciocínio Lógico-Matemático",
+      "Raciocínio Lógico-Matemático",
+      "Raciocínio Lógico",
+      6,
+      68,
+      5,
+      82,
+      "https://escutapolicial.com.br/aulas/raciocinio-logico/"
+    ],
+    [
+      "Informática",
+      "Informática",
+      "Informática",
+      3,
+      27,
+      3,
+      32,
+      "https://escutapolicial.com.br/aulas/informatica/"
+    ],
+    [
+      "Direito Administrativo",
+      "Direito Administrativo",
+      "Noções de Direito Administrativo",
+      10,
+      111,
+      10,
+      123,
+      "https://escutapolicial.com.br/aulas/administrativo/"
+    ],
+    [
+      "Direito Constitucional",
+      "Direito Constitucional",
+      "Noções de Direito Constitucional",
+      8,
+      81,
+      5,
+      49,
+      "https://escutapolicial.com.br/aulas/constitucional/"
+    ],
+    [
+      "Direito Penal",
+      "Direito Penal",
+      "Noções de Direito Penal e de Direito Processual Penal",
+      10,
+      141,
+      12,
+      164,
+      "https://escutapolicial.com.br/aulas/penal/"
+    ],
+    [
+      "Direito Processual Penal",
+      "Direito Processual Penal",
+      "Noções de Direito Penal e de Direito Processual Penal",
+      7,
+      90,
+      7,
+      90,
+      "https://escutapolicial.com.br/aulas/processual-penal/"
+    ],
+    [
+      "Legislação Especial",
+      "Legislação Especial",
+      "Legislação Especial",
+      12,
+      186,
+      58,
+      613,
+      "https://escutapolicial.com.br/aulas/legislacao-especial/"
+    ],
+    [
+      "Direitos Humanos",
+      "Direitos Humanos",
+      "Direitos Humanos",
+      3,
+      52,
+      3,
+      52,
+      "https://escutapolicial.com.br/aulas/direitos-humanos/"
+    ]
+  ]
+}

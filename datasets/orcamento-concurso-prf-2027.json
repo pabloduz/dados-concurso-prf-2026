@@ -1,0 +1,105 @@
+{
+  "dataset": "Orçamento do concurso PRF em 2027: pedido da PRF e PLOA 2027",
+  "url": "https://escutapolicial.com.br/dados/orcamento-concurso-prf-2027/",
+  "atualizadoEm": "2026-12-09",
+  "licenca": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
+  "citacao": "Escuta Policial - PRF em Números. \"Orçamento do concurso PRF em 2027: pedido da PRF e PLOA 2027\". Disponível em: https://escutapolicial.com.br/dados/orcamento-concurso-prf-2027/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
+  "fontes": [
+    "Nota Técnica nº 46/2026/CGOF/DIAD, PRF, Processo SEI 08004.000758/2026-67, documento SEI 77239868, CRC 686023FE (verificação em consultado em 09/12/2026): https://sei.prf.gov.br/verificar",
+    "Cópia pública da Nota Técnica nº 46/2026 (terceiro; consultado em 09/12/2026): https://www.acheconcursos.com.br/imagens/post/95068/nota-tecnica-no-46-2026-cgof-diad.pdf",
+    "Mensagem Presidencial do PLOA 2027, PLN nº 24/2026-CN (Congresso Nacional, consultado em 09/12/2026): https://www.congressonacional.leg.br/documents/150599582/159576836/Mensagem+Presidencial.pdf/017e2d83-8180-4375-bf6b-ac9b12e3470f",
+    "Emenda Constitucional nº 142, de 3 de dezembro de 2026, fundos do art. 144, § 11 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm"
+  ],
+  "colunas": [
+    "componente",
+    "gnd",
+    "valor_reais",
+    "natureza"
+  ],
+  "linhas": [
+    [
+      "Programação global da PRF no PLOA 2027 (UO 30107)",
+      "",
+      8424675071,
+      "PLOA"
+    ],
+    [
+      "Programação discricionária (RP 2) da PRF no PLOA 2027",
+      "",
+      1042658372,
+      "PLOA"
+    ],
+    [
+      "Ampliação pedida para as atuais atribuições",
+      "",
+      654343932,
+      "Pedido"
+    ],
+    [
+      "Concurso público, contratação da banca organizadora",
+      3,
+      101068083.99,
+      "Pedido (necessidade adicional da PEC)"
+    ],
+    [
+      "Kit de entrada e munição do Curso de Formação Policial",
+      3,
+      74905485.71,
+      "Pedido (necessidade adicional da PEC)"
+    ],
+    [
+      "Equipamentos permanentes, viaturas e infraestrutura para o novo efetivo",
+      4,
+      531352380.95,
+      "Pedido (necessidade adicional da PEC)"
+    ],
+    [
+      "Modal hidroviário e bases aéreas, custeio",
+      3,
+      53512560,
+      "Pedido (necessidade adicional da PEC)"
+    ],
+    [
+      "Modal hidroviário e bases aéreas, investimento",
+      4,
+      566097360,
+      "Pedido (necessidade adicional da PEC)"
+    ],
+    [
+      "Aviação operacional",
+      3,
+      76400000,
+      "Pedido (necessidade adicional da PEC)"
+    ],
+    [
+      "Tecnologia da informação e comunicação, custeio",
+      3,
+      136153709.64,
+      "Pedido (necessidade adicional da PEC)"
+    ],
+    [
+      "Tecnologia da informação e comunicação, investimento",
+      4,
+      61053364.71,
+      "Pedido (necessidade adicional da PEC)"
+    ],
+    [
+      "Inteligência, custeio",
+      3,
+      5400000,
+      "Pedido (necessidade adicional da PEC)"
+    ],
+    [
+      "Inteligência, investimento",
+      4,
+      20200000,
+      "Pedido (necessidade adicional da PEC)"
+    ],
+    [
+      "Ampliação total pedida sobre o PLOA 2027",
+      "",
+      2280486877.01,
+      "Pedido"
+    ]
+  ]
+}

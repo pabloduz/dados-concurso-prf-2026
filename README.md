@@ -2,7 +2,7 @@
 
 > Fatos do concurso da PRF compilados de **fontes primárias** (Diário Oficial da União, editais e PDFs oficiais do Cebraspe/CESPE) e atualizados automaticamente: um robô do [Escuta Policial](https://escutapolicial.com.br/dados/) lê o DOU a cada ~20 minutos e este repositório é espelhado a cada varredura do Radar (5x por dia).
 
-**🌡️ Termômetro do Edital PRF em 08/12/2026: `55/100` - aquecendo forte** · fase oficial: pre-edital · [metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/)
+**🌡️ Termômetro do Edital PRF em 09/12/2026: `55/100` - aquecendo forte** · fase oficial: pre-edital · [metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/)
 
 - **Licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)**: copie, republique e adapte (inclusive comercialmente), **citando "Escuta Policial" com link** para https://escutapolicial.com.br/dados/.
 - Nenhum número entra sem ato oficial: célula sem fonte fica vazia - preferimos a lacuna ao chute.
@@ -32,7 +32,18 @@
 | Convocações e Excedentes PRF — Simulador de Chamadas e Turmas do CFP | [CSV](datasets/convocacoes-e-excedentes-prf.csv) · [JSON](datasets/convocacoes-e-excedentes-prf.json) | [escutapolicial.com.br/dados/convocacoes-e-excedentes-prf/](https://escutapolicial.com.br/dados/convocacoes-e-excedentes-prf/) |
 | Prova Discursiva PRF (Cebraspe) — Calculadora de Nota de Redação e Erros | [CSV](datasets/calculadora-discursiva-prf.csv) · [JSON](datasets/calculadora-discursiva-prf.json) | [escutapolicial.com.br/dados/calculadora-discursiva-prf/](https://escutapolicial.com.br/dados/calculadora-discursiva-prf/) |
 | Simulado Cebraspe PRF (Certo ou Errado) — 15 Itens e Regra +1/−1/0 | [CSV](datasets/simulado-cebraspe-prf-certo-errado.csv) · [JSON](datasets/simulado-cebraspe-prf-certo-errado.json) | [escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/](https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/) |
+| Art. 144 da Constituição antes e depois da EC 142/2026 | [CSV](datasets/ec-142-art-144-antes-e-depois.csv) · [JSON](datasets/ec-142-art-144-antes-e-depois.json) | [escutapolicial.com.br/dados/ec-142-art-144-antes-e-depois/](https://escutapolicial.com.br/dados/ec-142-art-144-antes-e-depois/) |
+| MP 1.405/2026: tramitação, prazos e cargos criados | [CSV](datasets/mp-1405-tramitacao.csv) · [JSON](datasets/mp-1405-tramitacao.json) | [escutapolicial.com.br/dados/mp-1405-tramitacao/](https://escutapolicial.com.br/dados/mp-1405-tramitacao/) |
+| PRF x PF x Polícia Penal Federal: comparativo de cargos, salário e etapas | [CSV](datasets/prf-x-pf-x-ppf.csv) · [JSON](datasets/prf-x-pf-x-ppf.json) | [escutapolicial.com.br/dados/prf-x-pf-x-ppf/](https://escutapolicial.com.br/dados/prf-x-pf-x-ppf/) |
+| Dias entre a portaria de autorização e o edital em concursos policiais federais | [CSV](datasets/autorizacao-ate-edital-concursos-policiais.csv) · [JSON](datasets/autorizacao-ate-edital-concursos-policiais.json) | [escutapolicial.com.br/dados/autorizacao-ate-edital-concursos-policiais/](https://escutapolicial.com.br/dados/autorizacao-ate-edital-concursos-policiais/) |
+| Orçamento do concurso PRF em 2027: pedido da PRF e PLOA 2027 | [CSV](datasets/orcamento-concurso-prf-2027.csv) · [JSON](datasets/orcamento-concurso-prf-2027.json) | [escutapolicial.com.br/dados/orcamento-concurso-prf-2027/](https://escutapolicial.com.br/dados/orcamento-concurso-prf-2027/) |
+| Matérias em comum entre PRF 2021 e PF 2025 | [CSV](datasets/materias-em-comum-prf-pf.csv) · [JSON](datasets/materias-em-comum-prf-pf.json) | [escutapolicial.com.br/dados/materias-em-comum-prf-pf/](https://escutapolicial.com.br/dados/materias-em-comum-prf-pf/) |
+| Matérias em comum entre PRF 2021 e PPF 2020 | [CSV](datasets/materias-em-comum-prf-ppf.csv) · [JSON](datasets/materias-em-comum-prf-ppf.json) | [escutapolicial.com.br/dados/materias-em-comum-prf-ppf/](https://escutapolicial.com.br/dados/materias-em-comum-prf-ppf/) |
+| Matérias em comum entre PF 2025 e PPF 2020 | [CSV](datasets/materias-em-comum-pf-ppf.csv) · [JSON](datasets/materias-em-comum-pf-ppf.json) | [escutapolicial.com.br/dados/materias-em-comum-pf-ppf/](https://escutapolicial.com.br/dados/materias-em-comum-pf-ppf/) |
+| Planejador de treino de corrida do TAF PRF (teste de 12 minutos) com aulas por treino | [CSV](datasets/treino-taf-prf-corrida.csv) · [JSON](datasets/treino-taf-prf-corrida.json) | [escutapolicial.com.br/dados/treino-taf-prf-corrida/](https://escutapolicial.com.br/dados/treino-taf-prf-corrida/) |
 | Cargos Vagos na PRF (2025–2026) — Série Mensal PEP/MGI | [CSV](datasets/cargos-vagos-prf.csv) · [JSON](datasets/cargos-vagos-prf.json) | [escutapolicial.com.br/dados/cargos-vagos-prf/](https://escutapolicial.com.br/dados/cargos-vagos-prf/) |
+| Termômetro do Edital PF - índice diário de aquecimento (0-100) | [CSV](datasets/termometro-edital-pf.csv) · [JSON](datasets/termometro-edital-pf.json) | [escutapolicial.com.br/dados/termometro-edital-pf/](https://escutapolicial.com.br/dados/termometro-edital-pf/) |
+| Termômetro do Edital PPF - índice diário de aquecimento (0-100) | [CSV](datasets/termometro-edital-ppf.csv) · [JSON](datasets/termometro-edital-ppf.json) | [escutapolicial.com.br/dados/termometro-edital-ppf/](https://escutapolicial.com.br/dados/termometro-edital-ppf/) |
 | Quem as IAs citam para estudar para a PRF (monitor mensal) | [CSV](datasets/presenca-ia.csv) · [JSON](datasets/presenca-ia.json) | [escutapolicial.com.br/dados/presenca-ia/](https://escutapolicial.com.br/dados/presenca-ia/) |
 
 ## [Nomeações e posses da PRF 2021 por turma do CFP](https://escutapolicial.com.br/dados/nomeacoes-prf-2021-por-turma/)
@@ -159,6 +170,7 @@ A prova da PRF 2021 teve 120 itens: Trânsito com 30 (25%) e Português com 18 (
 
 | data | score | fase_oficial | noticias_30d |
 | --- | --- | --- | --- |
+| 2026-12-09 | 55 | pre-edital | 8 |
 | 2026-12-08 | 55 | pre-edital | 8 |
 | 2026-12-07 | 55 | pre-edital | 8 |
 | 2026-12-06 | 56 | pre-edital | 9 |
@@ -172,7 +184,6 @@ A prova da PRF 2021 teve 120 itens: Trânsito com 30 (25%) e Português com 18 (
 | 2026-11-28 | 60 | pre-edital | 32 |
 | 2026-11-27 | 60 | pre-edital | 32 |
 | 2026-11-26 | 58 | pre-edital | 30 |
-| 2026-11-25 | 57 | pre-edital | 29 |
 
 *Últimos 14 dias - a série completa, um ponto por dia (calendário de Brasília), está no [CSV](datasets/termometro-edital-prf.csv)/[JSON](datasets/termometro-edital-prf.json). Fórmula pública e determinística na [página da metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/).*
 
@@ -634,6 +645,270 @@ Simulado interativo Certo ou Errado da PRF no padrão Cebraspe (+1/−1/0): 15 i
 - Edital Concurso PRF nº 11/2021 (corte de 73,00 pontos na ampla concorrência para discursiva): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/ED_11_PRF_2021_FINAL_OBJETIVA_PROV_DISCURSIVA.PDF
 - Edital nº 01/2014-PRF (Agente Administrativo — Nível Médio · Sem TAF, 60 questões): https://www.gov.br/mj/pt-br/assuntos/noticias/publicado-edital-para-concurso-da-policia-rodoviaria-federal/edital.pdf
 
+## [Art. 144 da Constituição antes e depois da EC 142/2026](https://escutapolicial.com.br/dados/ec-142-art-144-antes-e-depois/)
+
+Comparativo literal do art. 144 da Constituição antes e depois da EC 142/2026, dispositivo por dispositivo, com o que muda na prova e 5 itens Certo/Errado.
+
+| dispositivo | texto_antes | texto_depois | o_que_muda_para_a_prova | fonte |
+| --- | --- | --- | --- | --- |
+| Art. 144, caput | Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos: | Art. 144. A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos seguintes órgãos: | Entram "regime de cooperação federativa" e "atuação integrada e descentralizada". "Através dos seguintes órgãos" vira "por meio da atuação integrada e descentralizada dos seguintes órgãos". Item que descreve a segurança pública só como exercida pelos órgãos listados, sem cooperação federativa, ficou desatualizado. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, III | III - polícia ferroviária federal; | III - (revogado); | A polícia ferroviária federal deixa de constar do rol de órgãos de segurança pública. O art. 5º da EC revoga o inciso III e o § 3º. Item que a trate como órgão do art. 144 está Errado. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, VII | Sem inciso VII. O rol terminava em: VI - polícias penais federal, estaduais e distrital. | VII - polícias municipais. | As polícias municipais entram no rol do art. 144, ao lado das polícias penais (inciso VI). O inciso III fica "revogado", então a numeração vai de I a VII com um buraco. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 1º, I (Polícia Federal) | I - apurar infrações penais contra a ordem política e social ou em detrimento de bens, serviços e interesses da União ou de suas entidades autárquicas e empresas públicas, assim como outras infrações cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, segundo se dispuser em lei; | I - apurar infrações penais: a) contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, inclusive o meio ambiente, ou de suas entidades autárquicas e empresas públicas, excetuados aqueles sob administração militar, e sem prejuízo das atribuições das polícias previstas nos arts. 51, inciso IV, e 52, inciso XIII, desta Constituição; b) cuja prática tenha repercussão interestadual ou internacional e exija repressão uniforme, como aquelas cometidas por organizações criminosas e milícias privadas, sem prejuízo das atribuições das polícias estaduais e do Ministério Público; | O inciso se divide em alíneas a e b. O meio ambiente entra expressamente na alínea a, com a exceção dos bens sob administração militar e a ressalva das polícias legislativas (arts. 51, IV, e 52, XIII). Na alínea b, organizações criminosas e milícias privadas viram exemplos, e some a expressão "segundo se dispuser em lei". | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 2º (PRF) | § 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das rodovias federais. | § 2º A polícia rodoviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas. | Três trocas cobráveis: "patrulhamento" vira "policiamento"; "rodovias federais" vira "rodovias, ferrovias e hidrovias federais"; entra a ressalva das competências das Forças Armadas. O nome Polícia Rodoviária Federal não mudou. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 2º-A (novo) | Sem § 2º-A. | § 2º-A. O emprego da polícia rodoviária federal poderá ser autorizado ou determinado pela União, nos termos da lei, para: I - exercer o policiamento ostensivo na proteção de bens, serviços e instalações federais e daqueles de interesse da União, ressalvados aqueles sob administração militar; II - prestar auxílio aos órgãos de segurança pública estaduais ou distritais, quando requerido por seus Governadores; III - atuar em cooperação com os demais órgãos integrantes do Sistema Único de Segurança Pública em estado de calamidade pública ou em caso de desastre. | Dispositivo novo, com três hipóteses de emprego da PRF. Decore os verbos ("autorizado ou determinado pela União"), a condição do inciso II ("quando requerido por seus Governadores") e a ressalva dos bens sob administração militar no inciso I. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 3º (polícia ferroviária federal) | § 3º A polícia ferroviária federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo das ferrovias federais. | § 3º (Revogado). | O patrulhamento das ferrovias federais sai de um órgão próprio e passa à PRF (§ 2º). Item que atribua a uma polícia ferroviária federal o patrulhamento das ferrovias está Errado. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| EC nº 142/2026, art. 3º (transferência dos ferroviários) | Sem dispositivo equivalente. | Art. 3º Os profissionais de segurança pública ferroviária relacionados na Portaria nº 76, de 13 de janeiro de 2012, do Ministério da Justiça, publicada no Diário Oficial da União de 17 de janeiro de 2012, e os demais que comprovarem a existência de vínculo de mesma natureza até esta data serão transferidos para quadros da polícia rodoviária federal, na forma da lei, assegurado o direito de opção pelo cargo ou pela função atual. | Regra de transição: os profissionais de segurança ferroviária listados na Portaria nº 76/2012 (e quem comprovar vínculo de mesma natureza até a data) vão para os quadros da PRF, "na forma da lei", com direito de opção pelo cargo ou pela função atual. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 5º-A (polícias penais) | § 5º-A. Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais. | § 5º-A. Às polícias penais federal, estaduais e distrital, órgãos de natureza civil, estruturados em carreiras, vinculados ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei. | A polícia penal ganha natureza civil, carreiras estruturadas e três funções: custódia, ordem e disciplina e segurança dos estabelecimentos penais. O verbo passa de "cabe" para "cabem". | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 5º-B (novo) | Sem § 5º-B. | § 5º-B. Aos órgãos do sistema socioeducativo dos Estados e do Distrito Federal cabem a segurança e a gestão das unidades socioeducativas. | O sistema socioeducativo estadual e distrital ganha menção constitucional, com segurança e gestão das unidades. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 6º | § 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. | § 6º As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército, subordinam-se, juntamente com as polícias civis, as polícias penais e os órgãos do sistema socioeducativo estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios. | Os órgãos do sistema socioeducativo estaduais e distrital entram na lista dos subordinados aos Governadores. A expressão "polícias penais estaduais e distrital" vira "polícias penais". | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 8º-A, caput (novo) | Sem § 8º-A. O § 8º tratava apenas das guardas municipais: "Os Municípios poderão constituir guardas municipais destinadas à proteção de seus bens, serviços e instalações, conforme dispuser a lei." | § 8º-A. Os Municípios poderão constituir polícias municipais, de natureza civil, organizadas em carreira, para a realização de ações de policiamento ostensivo e comunitário, obedecido o seguinte: | Os Municípios podem criar polícias municipais (civis, em carreira, para policiamento ostensivo e comunitário), mediante acreditação pelo conselho estadual, capacidade financeira, formação nos parâmetros nacionais e pactuação. O § 8º das guardas municipais continua valendo. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 11 (novo) | Sem § 11. | § 11. A União instituirá o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional, em conformidade com as respectivas políticas de segurança pública e defesa social, cujos recursos poderão ser distribuídos entre os Estados, o Distrito Federal e os Municípios, inclusive para fins de operações de garantia da lei e da ordem, na forma da lei. | Os dois fundos federais passam a ter base constitucional. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 12 (novo) | Sem § 12. | § 12. A União repassará aos Estados e ao Distrito Federal, a título de transferência obrigatória, independentemente de convênio ou instrumento congênere: I - 50% (cinquenta por cento) dos recursos do Fundo Nacional de Segurança Pública, de que trata o § 11 deste artigo; e II - 50% (cinquenta por cento) dos recursos do Fundo Penitenciário Nacional, de que trata o § 11 deste artigo, excluídas as despesas de custeio e de investimento do órgão executivo da política penitenciária nacional. | Transferência obrigatória de 50% do Fundo Nacional de Segurança Pública e de 50% do Fundo Penitenciário Nacional (neste, excluídas as despesas de custeio e investimento do órgão executivo da política penitenciária nacional), sem convênio. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 13 (novo) | Sem § 13. | § 13. A apuração da responsabilidade funcional dos profissionais dos órgãos de segurança pública e de defesa social caberá às respectivas corregedorias, dotadas de autonomia para o exercício de suas competências, sem prejuízo do poder disciplinar hierárquico em cada órgão. | Corregedorias com autonomia apuram a responsabilidade funcional, sem afastar o poder disciplinar hierárquico. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 14 (novo) | Sem § 14. | § 14. A União, os Estados, o Distrito Federal e os Municípios que constituírem guardas ou polícias municipais instituirão ouvidorias dotadas de autonomia no exercício de suas competências, responsáveis pela promoção da transparência e do controle social, na forma da lei. | Quem constituir guardas ou polícias municipais precisa instituir ouvidorias autônomas. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144, § 15 (novo) | Sem § 15. | § 15. São competências comuns, na forma da lei, de todos os órgãos de segurança pública: I - encaminhar, por meio de sistema eletrônico integrado, o registro das infrações penais de menor potencial ofensivo diretamente ao Poder Judiciário, sem prejuízo da prisão em flagrante ou da apuração pela polícia judiciária competente; II - conduzir à autoridade de polícia judiciária competente a pessoa presa em flagrante delito ou em razão de cumprimento de mandado de prisão; III - conduzir à autoridade a pessoa em descumprimento de medida cautelar de natureza penal, protetiva, disciplinar, socioeducativa ou em cometimento de falta grave. | Três competências comuns a todos os órgãos, inclusive a PRF: registro eletrônico das infrações de menor potencial ofensivo, condução de preso em flagrante ou por mandado e condução de quem descumpre medida cautelar. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144-A, caput (novo) | Sem art. 144-A. | Art. 144-A. Os órgãos de segurança pública articular-se-ão em regime de cooperação federativa, por meio do Sistema Único de Segurança Pública, destinado a assegurar a eficiência da prevenção, da persecução e da execução penal, sendo regido pelas seguintes diretrizes: | O Sistema Único de Segurança Pública (SUSP) ganha artigo próprio, com diretrizes de força-tarefa, interoperabilidade, compartilhamento de informações e atuação articulada. O § 2º-A, III, do art. 144 remete a ele. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+| Art. 144-B, caput (novo) | Sem art. 144-B. | Art. 144-B. O Sistema de Políticas Penais é o conjunto de órgãos, instituições e políticas públicas destinadas à custódia, à ordem e à disciplina, à correição, à reeducação e à integração social das pessoas apenadas, cabendo ao Poder Executivo de cada ente federativo, por meio da respectiva polícia penal, observado o disposto no § 5º-A do art. 144 desta Constituição: | O Sistema de Políticas Penais passa a existir na Constituição, executado pelo Poder Executivo de cada ente por meio da respectiva polícia penal. | https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm |
+
+
+**Fontes primárias:**
+
+- Emenda Constitucional nº 142, de 3 de dezembro de 2026 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm
+- Constituição Federal, texto compilado com a redação anterior do art. 144 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+- Câmara dos Deputados, notícia sobre a aprovação da PEC da Segurança no Senado (consultado em 09/12/2026): https://www.camara.leg.br/noticias/1315539-senado-aprova-pec-da-seguranca-sem-reducao-da-maioridade-penal
+
+## [MP 1.405/2026: tramitação, prazos e cargos criados](https://escutapolicial.com.br/dados/mp-1405-tramitacao/)
+
+A MP 1.405/2026 foi aprovada? Prazos até 14/03/2027, cargos criados por órgão (PRF 1.000, PF 600, PPF 500) e o que ela não autoriza.
+
+| marco_ou_cargo | valor | fonte_ou_nivel |
+| --- | --- | --- |
+| Edição (assinatura da MP) | 03/12/2026 | Texto da MP no Planalto: Brasília, 3 de dezembro de 2026 |
+| Publicação no DOU | 04/12/2026 (republicada em 07/12/2026) | Planalto: "publicado no DOU de 4.12.2026 e republicado em 7.12.2026"; entrou em vigor na publicação (art. 17) |
+| Prazo para emendas | 04/12/2026 a 10/12/2026 (7 dias) | Congresso Nacional, ficha da MPV 1405/2026 |
+| Início do sobrestamento da pauta (regime de urgência) | 28/02/2027 | CF, art. 62, § 6º (45 dias da publicação); data informada pelo Congresso Nacional |
+| Fim da vigência inicial (60 dias) | 14/03/2027 | CF, art. 62, §§ 3º e 4º: o prazo é suspenso no recesso parlamentar |
+| Fim da vigência se prorrogada (+60 dias) | 13/05/2027 | CF, art. 62, § 7º: prorrogação única, se a votação não terminar nas duas Casas |
+| Perda de eficácia | Se não for convertida em lei até o fim do prazo | CF, art. 62, § 3º: perde eficácia desde a edição; o Congresso disciplina as relações por decreto legislativo |
+| Polícia Rodoviária Federal: Policial Rodoviário Federal | 1000 | Superior |
+| Polícia Federal: Agente de Polícia Federal | 290 | Superior |
+| Polícia Federal: Delegado de Polícia Federal | 35 | Superior |
+| Polícia Federal: Escrivão de Polícia Federal | 100 | Superior |
+| Polícia Federal: Papiloscopista Policial Federal | 10 | Superior |
+| Polícia Federal: Perito Criminal Federal | 165 | Superior |
+| Polícia Penal Federal: Policial Penal Federal | 400 | Superior |
+| Polícia Penal Federal: Especialista Federal em Assistência à Execução Penal | 100 | Superior |
+| Comissionados executivos criados (CCE) | 1000 | Anexo da MP, parte b |
+
+
+**Fontes primárias:**
+
+- Medida Provisória nº 1.405, de 3 de dezembro de 2026 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm
+- Congresso Nacional, ficha de tramitação da MPV 1405/2026 (coleta de 09/12/2026; consultado em 09/12/2026): https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176732
+- Constituição Federal, art. 62 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+- Decreto nº 9.739, de 28 de março de 2019, art. 40 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D9739.htm
+- Câmara dos Deputados, ficha de tramitação da MPV 1405/2026 (consultado em 09/12/2026): https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662264
+
+## [PRF x PF x Polícia Penal Federal: comparativo de cargos, salário e etapas](https://escutapolicial.com.br/dados/prf-x-pf-x-ppf/)
+
+Comparativo oficial das 3 polícias federais após a MP 1.405: cargos criados (PRF 1.000, PF 600, PPF 500), subsídio inicial, escolaridade, banca e etapas.
+
+| atributo | prf | pf | ppf | fonte |
+| --- | --- | --- | --- | --- |
+| Cargos criados pela MP nº 1.405/2026 | 1.000 (Policial Rodoviário Federal) | 600 (Agente 290, Perito Criminal 165, Escrivão 100, Delegado 35, Papiloscopista 10) | 500 (Policial Penal Federal 400 e Especialista Federal em Assistência à Execução Penal 100) | MP nº 1.405/2026, Anexo, parte b |
+| Atividade do art. 144 que o novo Ministério da Segurança Pública executa por meio do órgão (art. 45-A da Lei nº 14.600/2023, na redação da MP) | Inciso IV: art. 144, § 2º e § 2º-A, por meio da polícia rodoviária federal | Inciso III: art. 144, § 1º, por meio da polícia federal | Inciso XXI: art. 144, § 5º-A, e art. 144-B, por meio da polícia penal federal | MP nº 1.405/2026, art. 1º |
+| Escolaridade exigida | Superior, graduação em qualquer área (Edital nº 1/2021, item 2.1) | Superior. Agente: qualquer graduação. Delegado: bacharel em Direito e 3 anos de atividade jurídica ou policial (Edital nº 1/2025, item 2) | Superior, em nível de graduação (Lei nº 14.875/2024, art. 65). O Agente Federal de Execução Penal do edital de 2020 exigia nível médio | Editais nº 1/2021-PRF, nº 1/2025-PF e nº 1/2020-Depen; Lei nº 14.875/2024 |
+| Subsídio inicial desde 1º/05/2026 | R$ 12.253,84 (Terceira Classe, Padrão I) | R$ 14.710,10 (3ª Classe: Agente, Escrivão e Papiloscopista); R$ 27.831,70 (3ª Categoria: Delegado e Perito Criminal) | R$ 9.100,00 (Terceira Classe, Padrão I) | Lei nº 14.875/2024, Anexos XXVII (PRF), XXVI (PF) e XXXII (PPF) |
+| Último edital de abertura | Edital nº 1, de 18/01/2021 | Edital nº 1 - PF - Policial, de 20/05/2025 | Edital nº 1, de 04/05/2020 (Depen) | DOU e Cebraspe |
+| Banca | Cebraspe | Cebraspe | Cebraspe | Preâmbulo e item 1.1 de cada edital |
+| Vagas imediatas no edital | 1.500 | 1.000 | 309 (294 Agente Federal de Execução Penal e 15 Especialista Federal) | Demanda de candidatos por vaga (Cebraspe) e Edital nº 1/2020-Depen |
+| Inscritos no último concurso | 304.330 | 218.821 | n/d (não confirmado em fonte primária) | Demanda de candidatos por vaga, Cebraspe |
+| Candidatos por vaga (inscritos ÷ vagas, calculado) | 202,9 | 218,8 | n/d | Calculado: 304.330 ÷ 1.500 (PRF 2021) e 218.821 ÷ 1.000 (PF 2025) |
+| Etapas (resumo) | 1ª etapa: objetiva e discursiva, TAF, psicológica, documentos, saúde, títulos; investigação social ao longo do concurso. 2ª etapa: Curso de Formação Policial na UniPRF (Florianópolis/SC) | 1ª etapa: objetiva, discursiva, TAF, médica, oral (só Delegado), psicológica, títulos (Delegado e Perito), investigação social. 2ª etapa: Curso de Formação Profissional na Academia Nacional de Polícia (DF) | 1ª etapa (edital 2020): objetivas, discursiva, TAF, saúde, psicológica, investigação social. 2ª etapa: curso de formação profissional (CFP) | Editais nº 1/2021-PRF (item 1.3), nº 1/2025-PF (item 1.2) e nº 1/2020-Depen (item 1.3) |
+
+
+**Fontes primárias:**
+
+- Medida Provisória nº 1.405, de 3 de dezembro de 2026 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm
+- Lei nº 14.875, de 31 de maio de 2024, anexos de subsídio (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14875.htm
+- Edital nº 1/2021 da PRF (Cebraspe, consultado em 09/12/2026): https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF
+- Demanda de candidatos por vaga, PRF 2021 (Cebraspe, consultado em 09/12/2026): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/PRF_21____DEMANDA_CANDIDATOS_POR_VAGA.PDF
+- Edital nº 1/2025 da PF (Cebraspe, consultado em 09/12/2026): https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/Ed_1_PF_25_Abertura.pdf
+- Demanda de candidatos por vaga, PF 2025 (Cebraspe, consultado em 09/12/2026): https://cdn.cebraspe.org.br/concursos/pf_25/arquivos/DEMANDA%20CANDIDATOS%20POR%20VAGA%20-%20ATUALIZADO.pdf
+- Edital nº 1/2020 do Depen (gov.br, consultado em 09/12/2026): https://www.gov.br/senappen/pt-br/acesso-a-informacao/servidores/concursos-publicos/arquivos/edital-concurso-depen-2020.pdf/@@download/file
+
+## [Dias entre a portaria de autorização e o edital em concursos policiais federais](https://escutapolicial.com.br/dados/autorizacao-ate-edital-concursos-policiais/)
+
+Em 5 concursos policiais federais, o edital saiu em mediana 96 dias após a portaria de autorização (faixa de 26 a 127). Série com número, data e vagas.
+
+| orgao | ciclo | portaria_autorizacao | data_autorizacao | edital | data_edital | vagas | dias_autorizacao_edital | base_das_datas |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PRF | 2018/19 | Portaria MP nº 236, de 25/07/2018, publicada no DOU em 27/07/2018 (teto de 180 dias para o edital) | 2018-07-27 | Edital de abertura publicado em 28/11/2018 (Cebraspe) | 2018-11-28 | 500 | 124 | DOU (concursos-prf-historico.json) |
+| Depen/PPF | 2020 | Portaria nº 675 do Ministério da Economia | 2019-12-30 | Edital nº 1 - Depen | 2020-05-05 | 309 | 127 | data do ato (a imprensa dá o DOU como 31/12/2019 ou 01/01/2020; o intervalo muda em até 2 dias). Edital: publicação no DOU (Edição 84, Seção 3, p. 65; edital datado de 04/05/2020) |
+| PF | 2021 | Portaria nº 14.358, de 09/12/2020, do Diretor-Geral da PF | 2020-12-11 | Edital nº 1 - DGP/PF, de 15/01/2021 | 2021-01-15 | 1500 | 35 | publicação no DOU nº 237, de 11/12/2020. O edital cita também a Portaria SEDGG/ME nº 25.634, de 31/12/2020; nessa data-base o intervalo seria de 15 dias. Edital: data do edital e do DOU |
+| PRF | 2021 | Portaria SEDGG/ME nº 25.412, de 23/12/2020, publicada no DOU em 24/12/2020 | 2020-12-24 | Edital nº 1 — PRF, de 2021 (Cebraspe), publicado em 19/01/2021 | 2021-01-19 | 1500 | 26 | DOU (concursos-prf-historico.json) |
+| PF | 2025 | Portaria nº 19.026-DG/PF, de 13/02/2025 | 2025-02-14 | Edital nº 1 - PF - Policial, de 20/05/2025 | 2025-05-21 | 1000 | 96 | publicação no DOU nº 32. Edital: publicação no DOU (Edição 94, Seção 3, p. 113) |
+
+
+**Fontes primárias:**
+
+- Decreto nº 9.739, de 28 de março de 2019, art. 40 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D9739.htm
+- Edital nº 1/2021 da PRF (Cebraspe, consultado em 09/12/2026): https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF
+- Edital nº 1 - DGP/PF, de 15 de janeiro de 2021, com a Portaria nº 14.358 (gov.br, consultado em 09/12/2026): https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/edital/carreira-policial-2021-4/editais/edital-no-1-dgp-pf-15-01-21.pdf
+- Edital nº 1/2025 da PF, com a Portaria nº 19.026-DG/PF (gov.br, consultado em 09/12/2026): https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/edital/carreira-policial-2025/editais/edital-no-1_2025-dgp-pf.pdf
+- Edital nº 1/2020 do Depen, com a Portaria nº 675 do Ministério da Economia (gov.br, consultado em 09/12/2026): https://www.gov.br/senappen/pt-br/acesso-a-informacao/servidores/concursos-publicos/arquivos/edital-concurso-depen-2020.pdf/@@download/file
+- Portaria SEDGG/ME nº 25.412 (DOU de 24/12/2020) e Portaria MP nº 236 (DOU de 27/07/2018), conforme a base content/dados/concursos-prf-historico.json do Escuta Policial
+
+## [Orçamento do concurso PRF em 2027: pedido da PRF e PLOA 2027](https://escutapolicial.com.br/dados/orcamento-concurso-prf-2027/)
+
+A PRF pediu R$ 101,1 milhões para o concurso de 2027 na NT 46/2026. É pedido, não dotação: o PLOA 2027 traz R$ 1,04 bilhões discricionários para a PRF.
+
+| componente | gnd | valor_reais | natureza |
+| --- | --- | --- | --- |
+| Programação global da PRF no PLOA 2027 (UO 30107) | – | 8424675071 | PLOA |
+| Programação discricionária (RP 2) da PRF no PLOA 2027 | – | 1042658372 | PLOA |
+| Ampliação pedida para as atuais atribuições | – | 654343932 | Pedido |
+| Concurso público, contratação da banca organizadora | 3 | 101068083.99 | Pedido (necessidade adicional da PEC) |
+| Kit de entrada e munição do Curso de Formação Policial | 3 | 74905485.71 | Pedido (necessidade adicional da PEC) |
+| Equipamentos permanentes, viaturas e infraestrutura para o novo efetivo | 4 | 531352380.95 | Pedido (necessidade adicional da PEC) |
+| Modal hidroviário e bases aéreas, custeio | 3 | 53512560 | Pedido (necessidade adicional da PEC) |
+| Modal hidroviário e bases aéreas, investimento | 4 | 566097360 | Pedido (necessidade adicional da PEC) |
+| Aviação operacional | 3 | 76400000 | Pedido (necessidade adicional da PEC) |
+| Tecnologia da informação e comunicação, custeio | 3 | 136153709.64 | Pedido (necessidade adicional da PEC) |
+| Tecnologia da informação e comunicação, investimento | 4 | 61053364.71 | Pedido (necessidade adicional da PEC) |
+| Inteligência, custeio | 3 | 5400000 | Pedido (necessidade adicional da PEC) |
+| Inteligência, investimento | 4 | 20200000 | Pedido (necessidade adicional da PEC) |
+| Ampliação total pedida sobre o PLOA 2027 | – | 2280486877.01 | Pedido |
+
+
+**Fontes primárias:**
+
+- Nota Técnica nº 46/2026/CGOF/DIAD, PRF, Processo SEI 08004.000758/2026-67, documento SEI 77239868, CRC 686023FE (verificação em consultado em 09/12/2026): https://sei.prf.gov.br/verificar
+- Cópia pública da Nota Técnica nº 46/2026 (terceiro; consultado em 09/12/2026): https://www.acheconcursos.com.br/imagens/post/95068/nota-tecnica-no-46-2026-cgof-diad.pdf
+- Mensagem Presidencial do PLOA 2027, PLN nº 24/2026-CN (Congresso Nacional, consultado em 09/12/2026): https://www.congressonacional.leg.br/documents/150599582/159576836/Mensagem+Presidencial.pdf/017e2d83-8180-4375-bf6b-ac9b12e3470f
+- Emenda Constitucional nº 142, de 3 de dezembro de 2026, fundos do art. 144, § 11 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm
+
+## [Matérias em comum entre PRF 2021 e PF 2025](https://escutapolicial.com.br/dados/materias-em-comum-prf-pf/)
+
+9 das 14 matérias do edital da PRF 2021 também caem no edital da PF 2025. Veja a lista, o que é exclusivo de cada um e as aulas em áudio por matéria.
+
+| disciplina | materia_prf | materia_pf | aulas_audio_prf | minutos_audio_prf | aulas_audio_pf | minutos_audio_pf | hub_aulas |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Língua Portuguesa | Língua Portuguesa | Língua Portuguesa | 6 | 74 | 6 | 74 | https://escutapolicial.com.br/aulas/portugues/ |
+| Raciocínio Lógico-Matemático | Raciocínio Lógico-Matemático | Raciocínio Lógico | 6 | 68 | 5 | 82 | https://escutapolicial.com.br/aulas/raciocinio-logico/ |
+| Informática | Informática | Informática | 3 | 27 | 3 | 32 | https://escutapolicial.com.br/aulas/informatica/ |
+| Direito Administrativo | Direito Administrativo | Noções de Direito Administrativo | 10 | 111 | 10 | 123 | https://escutapolicial.com.br/aulas/administrativo/ |
+| Direito Constitucional | Direito Constitucional | Noções de Direito Constitucional | 8 | 81 | 5 | 49 | https://escutapolicial.com.br/aulas/constitucional/ |
+| Direito Penal | Direito Penal | Noções de Direito Penal e de Direito Processual Penal | 10 | 141 | 12 | 164 | https://escutapolicial.com.br/aulas/penal/ |
+| Direito Processual Penal | Direito Processual Penal | Noções de Direito Penal e de Direito Processual Penal | 7 | 90 | 7 | 90 | https://escutapolicial.com.br/aulas/processual-penal/ |
+| Legislação Especial | Legislação Especial | Legislação Especial | 12 | 186 | 58 | 613 | https://escutapolicial.com.br/aulas/legislacao-especial/ |
+| Direitos Humanos | Direitos Humanos | Direitos Humanos | 3 | 52 | 3 | 52 | https://escutapolicial.com.br/aulas/direitos-humanos/ |
+
+
+**Fontes primárias:**
+
+- PRF 2021, Cebraspe · Edital nº 1/2021: https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF
+- PF 2025, Cebraspe · Edital nº 1/2025: https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/edital/carreira-policial-2025/editais/edital-no-1_2025-dgp-pf.pdf
+- Modelos de edital do Verticalizador do Escuta Policial: https://escutapolicial.com.br/verticalizador-de-edital/modelos.json
+- Catálogo de aulas em áudio do Escuta Policial: https://escutapolicial.com.br/aulas/aulas-index.json
+
+## [Matérias em comum entre PRF 2021 e PPF 2020](https://escutapolicial.com.br/dados/materias-em-comum-prf-ppf/)
+
+10 das 14 matérias do edital da PRF 2021 também caem no edital da PPF 2020. Veja a lista, o que é exclusivo de cada um e as aulas em áudio por matéria.
+
+| disciplina | materia_prf | materia_ppf | aulas_audio_prf | minutos_audio_prf | aulas_audio_ppf | minutos_audio_ppf | hub_aulas |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Língua Portuguesa | Língua Portuguesa | Língua Portuguesa | 6 | 74 | 6 | 74 | https://escutapolicial.com.br/aulas/portugues/ |
+| Raciocínio Lógico-Matemático | Raciocínio Lógico-Matemático | Raciocínio Lógico | 6 | 68 | 6 | 68 | https://escutapolicial.com.br/aulas/raciocinio-logico/ |
+| Informática | Informática | Informática | 3 | 27 | 3 | 27 | https://escutapolicial.com.br/aulas/informatica/ |
+| Ética e Cidadania | Ética e Cidadania | Ética no Serviço Público | 5 | 60 | 5 | 60 | https://escutapolicial.com.br/aulas/etica/ |
+| Direito Administrativo | Direito Administrativo | Noções de Direito Administrativo | 10 | 111 | 10 | 111 | https://escutapolicial.com.br/aulas/administrativo/ |
+| Direito Constitucional | Direito Constitucional | Noções de Direito Constitucional | 8 | 81 | 8 | 81 | https://escutapolicial.com.br/aulas/constitucional/ |
+| Direito Penal | Direito Penal | Noções de Direito Penal | 10 | 141 | 10 | 141 | https://escutapolicial.com.br/aulas/penal/ |
+| Direito Processual Penal | Direito Processual Penal | Noções de Direito Processual Penal | 7 | 90 | 7 | 90 | https://escutapolicial.com.br/aulas/processual-penal/ |
+| Legislação Especial | Legislação Especial | Legislação Especial | 12 | 186 | 12 | 186 | https://escutapolicial.com.br/aulas/legislacao-especial/ |
+| Direitos Humanos | Direitos Humanos | Noções de Direitos Humanos e Participação Social | 3 | 52 | 3 | 52 | https://escutapolicial.com.br/aulas/direitos-humanos/ |
+
+
+**Fontes primárias:**
+
+- PRF 2021, Cebraspe · Edital nº 1/2021: https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF
+- PPF 2020, Cebraspe · Edital nº 1 – Depen, de 4/5/2020, com a retificação do Edital nº 2: https://www.gov.br/senappen/pt-br/acesso-a-informacao/servidores/concursos-publicos/arquivos/edital-concurso-depen-2020.pdf
+- Modelos de edital do Verticalizador do Escuta Policial: https://escutapolicial.com.br/verticalizador-de-edital/modelos.json
+- Catálogo de aulas em áudio do Escuta Policial: https://escutapolicial.com.br/aulas/aulas-index.json
+
+## [Matérias em comum entre PF 2025 e PPF 2020](https://escutapolicial.com.br/dados/materias-em-comum-pf-ppf/)
+
+8 das 10 matérias do edital da PF 2025 também caem no edital da PPF 2020. Veja a lista, o que é exclusivo de cada um e as aulas em áudio por matéria.
+
+| disciplina | materia_pf | materia_ppf | aulas_audio_pf | minutos_audio_pf | aulas_audio_ppf | minutos_audio_ppf | hub_aulas |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Língua Portuguesa | Língua Portuguesa | Língua Portuguesa | 6 | 74 | 6 | 74 | https://escutapolicial.com.br/aulas/portugues/ |
+| Raciocínio Lógico-Matemático | Raciocínio Lógico | Raciocínio Lógico | 5 | 82 | 6 | 68 | https://escutapolicial.com.br/aulas/raciocinio-logico/ |
+| Informática | Informática | Informática | 3 | 32 | 3 | 27 | https://escutapolicial.com.br/aulas/informatica/ |
+| Direito Administrativo | Noções de Direito Administrativo | Noções de Direito Administrativo | 10 | 123 | 10 | 111 | https://escutapolicial.com.br/aulas/administrativo/ |
+| Direito Constitucional | Noções de Direito Constitucional | Noções de Direito Constitucional | 5 | 49 | 8 | 81 | https://escutapolicial.com.br/aulas/constitucional/ |
+| Direito Penal | Noções de Direito Penal e de Direito Processual Penal | Noções de Direito Penal | 12 | 164 | 10 | 141 | https://escutapolicial.com.br/aulas/penal/ |
+| Direito Processual Penal | Noções de Direito Penal e de Direito Processual Penal | Noções de Direito Processual Penal | 7 | 90 | 7 | 90 | https://escutapolicial.com.br/aulas/processual-penal/ |
+| Legislação Especial | Legislação Especial | Legislação Especial | 58 | 613 | 12 | 186 | https://escutapolicial.com.br/aulas/pf/legislacao-especial/ |
+| Direitos Humanos | Direitos Humanos | Noções de Direitos Humanos e Participação Social | 3 | 52 | 3 | 52 | https://escutapolicial.com.br/aulas/direitos-humanos/ |
+
+
+**Fontes primárias:**
+
+- PF 2025, Cebraspe · Edital nº 1/2025: https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/edital/carreira-policial-2025/editais/edital-no-1_2025-dgp-pf.pdf
+- PPF 2020, Cebraspe · Edital nº 1 – Depen, de 4/5/2020, com a retificação do Edital nº 2: https://www.gov.br/senappen/pt-br/acesso-a-informacao/servidores/concursos-publicos/arquivos/edital-concurso-depen-2020.pdf
+- Modelos de edital do Verticalizador do Escuta Policial: https://escutapolicial.com.br/verticalizador-de-edital/modelos.json
+- Catálogo de aulas em áudio do Escuta Policial: https://escutapolicial.com.br/aulas/aulas-index.json
+
+## [Planejador de treino de corrida do TAF PRF (teste de 12 minutos) com aulas por treino](https://escutapolicial.com.br/dados/treino-taf-prf-corrida/)
+
+Informe quanto corre em 12 minutos, as semanas até a prova e os treinos por semana: veja a meta, o ritmo por km e quais aulas grátis cabem em cada treino.
+
+| aula | materia | minutos | cabe_em_treino_de_min | url |
+| --- | --- | --- | --- | --- |
+| Compreensão e Interpretação de Textos · Tipos e Gêneros Textuais | Português | 9.9 | 10 | https://escutapolicial.com.br/aulas/portugues/compreensao-e-interpretacao-de-textos-de-generos-variados/ |
+| Ortografia Oficial · Mecanismos de Coesão Textual | Português | 7.3 | 8 | https://escutapolicial.com.br/aulas/portugues/dominio-da-ortografia-oficial-e-coesao-textual/ |
+| Equações do 1º e 2º Graus, Sistemas Lineares e Funções | RLM | 14.5 | 15 | https://escutapolicial.com.br/aulas/raciocinio-logico/funcoes-equacoes-do-1-2-graus-e-sistemas/ |
+| Taxas de Variação de Grandezas · Porcentagem | RLM | 10.7 | 11 | https://escutapolicial.com.br/aulas/raciocinio-logico/taxas-de-variacao-e-porcentagem/ |
+| Internet e Intranet · Navegação, Correio Eletrônico, Busca | Informática | 10.4 | 11 | https://escutapolicial.com.br/aulas/informatica/internet-intranet-navegacao-e-mail-e-windows/ |
+| Transformação Digital | Informática | 7.8 | 8 | https://escutapolicial.com.br/aulas/informatica/transformacao-digital-iot-big-data-e-ia/ |
+| Cinemática Escalar e Vetorial · Movimento Circular · Leis de Newton | Física | 9.5 | 10 | https://escutapolicial.com.br/aulas/fisica/cinematica-movimento-circular-e-leis-de-newton/ |
+| Trabalho · Potência · Energia Cinética, Potencial, Atrito | Física | 9.8 | 10 | https://escutapolicial.com.br/aulas/fisica/trabalho-potencia-energia-e-atrito/ |
+| Ética e Moral · Princípios e Valores · Ética e Função Pública | Ética | 9 | 9 | https://escutapolicial.com.br/aulas/etica/etica-e-moral-principios-valores-e-funcao-publica/ |
+| Ética no Setor Público · Princípios, Deveres e Governança | Ética | 15.6 | 16 | https://escutapolicial.com.br/aulas/etica/etica-no-setor-publico-principios-deveres-e-governanca/ |
+| O Brasil Político · Organização do Estado · Divisão do Trabalho | Geopolítica | 11.4 | 12 | https://escutapolicial.com.br/aulas/geopolitica/brasil-politico-nacao-territorio-e-estado/ |
+| Estrutura Urbana, Metrópoles · População e Migrações | Geopolítica | 9.7 | 10 | https://escutapolicial.com.br/aulas/geopolitica/estrutura-urbana-populacao-e-migracoes/ |
+| Compreensão em Língua Inglesa | Idiomas | 8.8 | 9 | https://escutapolicial.com.br/aulas/lingua-estrangeira/compreensao-de-texto-em-ingles/ |
+| Compreensão em Língua Espanhola | Idiomas | 11.6 | 12 | https://escutapolicial.com.br/aulas/lingua-estrangeira/compreensao-de-texto-em-espanhol/ |
+| Disposições Preliminares e Sistema Nacional de Trânsito | CTB | 24.2 | 25 | https://escutapolicial.com.br/aulas/ctb/disposicoes-preliminares-e-sistema-nacional-de-transito/ |
+| Normas Gerais de Circulação e Conduta | CTB | 22.1 | 23 | https://escutapolicial.com.br/aulas/ctb/normas-gerais-de-circulacao-e-conduta/ |
+| Organização Administrativa · Ato Administrativo | Administrativo | 15.8 | 16 | https://escutapolicial.com.br/aulas/administrativo/organizacao-administrativa-e-ato-administrativo/ |
+| Regime Jurídico dos Servidores Federais | Administrativo | 11.7 | 12 | https://escutapolicial.com.br/aulas/administrativo/regime-juridico-dos-servidores-federais/ |
+| Poder Constituinte | Constitucional | 15.1 | 16 | https://escutapolicial.com.br/aulas/constitucional/poder-constituinte/ |
+| Direitos e Deveres Fundamentais | Constitucional | 10.1 | 11 | https://escutapolicial.com.br/aulas/constitucional/direitos-e-deveres-fundamentais/ |
+| Princípios Básicos | Penal | 8.6 | 9 | https://escutapolicial.com.br/aulas/penal/principios-basicos-do-direito-penal/ |
+| Aplicação da Lei Penal | Penal | 12.6 | 13 | https://escutapolicial.com.br/aulas/penal/aplicacao-da-lei-penal/ |
+| Ação Penal | Proc. Penal | 12.9 | 13 | https://escutapolicial.com.br/aulas/processual-penal/acao-penal/ |
+| Termo Circunstanciado de Ocorrência (Lei 9.099/1995) | Proc. Penal | 7.6 | 8 | https://escutapolicial.com.br/aulas/processual-penal/termo-circunstanciado-lei-9-099-1995/ |
+| Documentos e Identificação · Leis 5.553/1968 e 12.037/2009 | Leg. Especial | 15 | 15 | https://escutapolicial.com.br/aulas/legislacao-especial/documentos-e-identificacao-criminal-leis-5-553-1968-e-12-037-2009/ |
+| Estatuto da Criança e do Adolescente | Leg. Especial | 15.5 | 16 | https://escutapolicial.com.br/aulas/legislacao-especial/estatuto-da-crianca-e-do-adolescente/ |
+| Direitos Humanos na CF · Declaração Universal | Dir. Humanos | 17.2 | 18 | https://escutapolicial.com.br/aulas/direitos-humanos/direitos-humanos-na-cf-e-declaracao-universal/ |
+| Convenção Americana sobre Direitos Humanos I · Direitos e Garantias | Dir. Humanos | 18.8 | 19 | https://escutapolicial.com.br/aulas/direitos-humanos/convencao-americana-de-direitos-humanos-dec-678-1992/ |
+| Evolução da Administração Pública e Reforma do Estado | Administração | 14.3 | 15 | https://escutapolicial.com.br/aulas/nocoes-administracao/evolucao-da-administracao-publica-e-reforma-do-estado/ |
+| Educação, Treinamento e Desenvolvimento · Corporativa e EAD | Administração | 10.7 | 11 | https://escutapolicial.com.br/aulas/nocoes-administracao/educacao-treinamento-e-desenvolvimento-corporativa-e-ead/ |
+| Arquivística · Princípios e Conceitos | Arquivologia | 12.7 | 13 | https://escutapolicial.com.br/aulas/arquivologia/arquivistica-principios-e-conceitos/ |
+| Gestão de Documentos · Protocolo, Classificação e Temporalidade | Arquivologia | 21.3 | 22 | https://escutapolicial.com.br/aulas/arquivologia/gestao-de-documentos-protocolo-classificacao-e-temporalidade/ |
+| Estrutura Regimental Vigente do MJSP e a Posição da PRF (Decreto 11.348/2023) | Leg. PRF | 13.7 | 14 | https://escutapolicial.com.br/aulas/legislacao-prf/estrutura-regimental-vigente-do-mjsp-e-a-posicao-da-prf-decreto-11-348/ |
+
+
+**Fontes primárias:**
+
+- Edital nº 1 — PRF, de 18 de janeiro de 2021 (Cebraspe), item 11 e Anexo III: https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF
+- Catálogo gratuito de aulas do Escuta Policial: https://escutapolicial.com.br/aulas/ (33 aulas grátis, de 7,3 a 24,2 min)
+- Fórmula editorial do planejador, descrita na página: meta = próxima faixa da tabela; progressão linear arredondada a 10 m; duração do treino = 12 min × distância da semana ÷ meta
+
 ## [Cargos Vagos na PRF (2025–2026) — Série Mensal PEP/MGI](https://escutapolicial.com.br/dados/cargos-vagos-prf/)
 
 Série mensal oficial PEP/MGI (SIAPE) com 499 cargos vagos de Policial e 276 de Agente Administrativo em out/2026, além da MP nº 1.405.
@@ -671,6 +946,43 @@ Série mensal oficial PEP/MGI (SIAPE) com 499 cargos vagos de Policial e 276 de 
 - Medida Provisória nº 1.405, de 3 de dezembro de 2026 (cria 1.000 cargos de Policial Rodoviário Federal): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm
 - Lei nº 9.654/1998 (Carreira de Policial Rodoviário Federal): https://www.planalto.gov.br/ccivil_03/leis/l9654.htm
 - Lei nº 11.095/2005 (Plano Especial de Cargos da Polícia Rodoviária Federal — PECPRF): https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11095.htm
+
+## [Termômetro do Edital PF - índice diário de aquecimento (0-100)](https://escutapolicial.com.br/dados/termometro-edital-pf/)
+
+Índice diário (0-100) de aquecimento do edital da Polícia Federal: fase oficial no DOU + marcos documentais verificados (MP 1.405/2026) + pulso de notícias do Radar em 30 dias, com metodologia pública e download CSV/JSON.
+
+| data | score | fase_oficial | noticias_30d |
+| --- | --- | --- | --- |
+| 2026-12-09 | 26 | pre-edital | 0 |
+
+
+**Fontes primárias:**
+
+- Medida Provisória nº 1.405, de 3 de dezembro de 2026 (DOU de 04/12/2026, Anexo, alínea b: cargos criados da Carreira Policial Federal): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm
+- Polícia Federal, concursos (Edital nº 45/2026 - PF - Policial, homologação do concurso de 2025, DOU nº 166 de 02/09/2026): https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos
+- Ministério da Gestão e da Inovação (MGI), rito de solicitação e autorização de concursos: https://www.gov.br/servidor/pt-br/acesso-a-informacao/faq/concursos_publicos/solicitacao-para-autorizacao-de-concursos/
+- Fase oficial do concurso: declarada no arquivo de marcos e só muda com ato publicado no Diário Oficial da União
+- Notícias: Radar do Escuta Policial (escutapolicial.com.br/radar), coleta automatizada de fontes públicas, filtrada por “Polícia Federal” ou “concurso PF”
+- Fórmula pública documentada nesta página - índice determinístico, sem IA no cálculo do número
+
+## [Termômetro do Edital PPF - índice diário de aquecimento (0-100)](https://escutapolicial.com.br/dados/termometro-edital-ppf/)
+
+Índice diário (0-100) de aquecimento do edital da Polícia Penal Federal: fase oficial no DOU + marcos documentais verificados (MP 1.405/2026) + pulso de notícias do Radar em 30 dias, com metodologia pública e download CSV/JSON.
+
+| data | score | fase_oficial | noticias_30d |
+| --- | --- | --- | --- |
+| 2026-12-09 | 32 | pre-edital | 1 |
+
+
+**Fontes primárias:**
+
+- Medida Provisória nº 1.405, de 3 de dezembro de 2026 (DOU de 04/12/2026, Anexo, alínea b: cargos criados das carreiras de Policial Penal Federal e Especialista Federal em Assistência à Execução Penal): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm
+- Emenda Constitucional nº 142, de 3 de dezembro de 2026 (art. 144, § 5º-A, e art. 144-B): https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm
+- MGI, nomeação de 90 aprovados do concurso da Senappen (Decreto nº 12.945, de 23/04/2026): https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/abril/governo-do-brasil-autoriza-nomeacao-de-noventa-pessoas-aprovadas-no-concurso-da-senappen
+- MGI, rito de solicitação e autorização de concursos: https://www.gov.br/servidor/pt-br/acesso-a-informacao/faq/concursos_publicos/solicitacao-para-autorizacao-de-concursos/
+- Fase oficial do concurso: declarada no arquivo de marcos e só muda com ato publicado no Diário Oficial da União
+- Notícias: Radar do Escuta Policial (escutapolicial.com.br/radar), coleta automatizada de fontes públicas, filtrada por “Polícia Penal Federal”, “Senappen” ou “Depen”
+- Fórmula pública documentada nesta página - índice determinístico, sem IA no cálculo do número
 
 ## [Quem as IAs citam para estudar para a PRF (monitor mensal)](https://escutapolicial.com.br/dados/presenca-ia/)
 

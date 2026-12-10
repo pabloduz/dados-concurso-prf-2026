@@ -1,0 +1,252 @@
+{
+  "dataset": "Planejador de treino de corrida do TAF PRF (teste de 12 minutos) com aulas por treino",
+  "url": "https://escutapolicial.com.br/dados/treino-taf-prf-corrida/",
+  "atualizadoEm": "2026-12-09",
+  "licenca": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
+  "citacao": "Escuta Policial - PRF em Números. \"Planejador de treino de corrida do TAF PRF (teste de 12 minutos) com aulas por treino\". Disponível em: https://escutapolicial.com.br/dados/treino-taf-prf-corrida/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
+  "fontes": [
+    "Edital nº 1 — PRF, de 18 de janeiro de 2021 (Cebraspe), item 11 e Anexo III: https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF",
+    "Catálogo gratuito de aulas do Escuta Policial: https://escutapolicial.com.br/aulas/ (33 aulas grátis, de 7,3 a 24,2 min)",
+    "Fórmula editorial do planejador, descrita na página: meta = próxima faixa da tabela; progressão linear arredondada a 10 m; duração do treino = 12 min × distância da semana ÷ meta"
+  ],
+  "colunas": [
+    "aula",
+    "materia",
+    "minutos",
+    "cabe_em_treino_de_min",
+    "url"
+  ],
+  "linhas": [
+    [
+      "Compreensão e Interpretação de Textos · Tipos e Gêneros Textuais",
+      "Português",
+      9.9,
+      10,
+      "https://escutapolicial.com.br/aulas/portugues/compreensao-e-interpretacao-de-textos-de-generos-variados/"
+    ],
+    [
+      "Ortografia Oficial · Mecanismos de Coesão Textual",
+      "Português",
+      7.3,
+      8,
+      "https://escutapolicial.com.br/aulas/portugues/dominio-da-ortografia-oficial-e-coesao-textual/"
+    ],
+    [
+      "Equações do 1º e 2º Graus, Sistemas Lineares e Funções",
+      "RLM",
+      14.5,
+      15,
+      "https://escutapolicial.com.br/aulas/raciocinio-logico/funcoes-equacoes-do-1-2-graus-e-sistemas/"
+    ],
+    [
+      "Taxas de Variação de Grandezas · Porcentagem",
+      "RLM",
+      10.7,
+      11,
+      "https://escutapolicial.com.br/aulas/raciocinio-logico/taxas-de-variacao-e-porcentagem/"
+    ],
+    [
+      "Internet e Intranet · Navegação, Correio Eletrônico, Busca",
+      "Informática",
+      10.4,
+      11,
+      "https://escutapolicial.com.br/aulas/informatica/internet-intranet-navegacao-e-mail-e-windows/"
+    ],
+    [
+      "Transformação Digital",
+      "Informática",
+      7.8,
+      8,
+      "https://escutapolicial.com.br/aulas/informatica/transformacao-digital-iot-big-data-e-ia/"
+    ],
+    [
+      "Cinemática Escalar e Vetorial · Movimento Circular · Leis de Newton",
+      "Física",
+      9.5,
+      10,
+      "https://escutapolicial.com.br/aulas/fisica/cinematica-movimento-circular-e-leis-de-newton/"
+    ],
+    [
+      "Trabalho · Potência · Energia Cinética, Potencial, Atrito",
+      "Física",
+      9.8,
+      10,
+      "https://escutapolicial.com.br/aulas/fisica/trabalho-potencia-energia-e-atrito/"
+    ],
+    [
+      "Ética e Moral · Princípios e Valores · Ética e Função Pública",
+      "Ética",
+      9,
+      9,
+      "https://escutapolicial.com.br/aulas/etica/etica-e-moral-principios-valores-e-funcao-publica/"
+    ],
+    [
+      "Ética no Setor Público · Princípios, Deveres e Governança",
+      "Ética",
+      15.6,
+      16,
+      "https://escutapolicial.com.br/aulas/etica/etica-no-setor-publico-principios-deveres-e-governanca/"
+    ],
+    [
+      "O Brasil Político · Organização do Estado · Divisão do Trabalho",
+      "Geopolítica",
+      11.4,
+      12,
+      "https://escutapolicial.com.br/aulas/geopolitica/brasil-politico-nacao-territorio-e-estado/"
+    ],
+    [
+      "Estrutura Urbana, Metrópoles · População e Migrações",
+      "Geopolítica",
+      9.7,
+      10,
+      "https://escutapolicial.com.br/aulas/geopolitica/estrutura-urbana-populacao-e-migracoes/"
+    ],
+    [
+      "Compreensão em Língua Inglesa",
+      "Idiomas",
+      8.8,
+      9,
+      "https://escutapolicial.com.br/aulas/lingua-estrangeira/compreensao-de-texto-em-ingles/"
+    ],
+    [
+      "Compreensão em Língua Espanhola",
+      "Idiomas",
+      11.6,
+      12,
+      "https://escutapolicial.com.br/aulas/lingua-estrangeira/compreensao-de-texto-em-espanhol/"
+    ],
+    [
+      "Disposições Preliminares e Sistema Nacional de Trânsito",
+      "CTB",
+      24.2,
+      25,
+      "https://escutapolicial.com.br/aulas/ctb/disposicoes-preliminares-e-sistema-nacional-de-transito/"
+    ],
+    [
+      "Normas Gerais de Circulação e Conduta",
+      "CTB",
+      22.1,
+      23,
+      "https://escutapolicial.com.br/aulas/ctb/normas-gerais-de-circulacao-e-conduta/"
+    ],
+    [
+      "Organização Administrativa · Ato Administrativo",
+      "Administrativo",
+      15.8,
+      16,
+      "https://escutapolicial.com.br/aulas/administrativo/organizacao-administrativa-e-ato-administrativo/"
+    ],
+    [
+      "Regime Jurídico dos Servidores Federais",
+      "Administrativo",
+      11.7,
+      12,
+      "https://escutapolicial.com.br/aulas/administrativo/regime-juridico-dos-servidores-federais/"
+    ],
+    [
+      "Poder Constituinte",
+      "Constitucional",
+      15.1,
+      16,
+      "https://escutapolicial.com.br/aulas/constitucional/poder-constituinte/"
+    ],
+    [
+      "Direitos e Deveres Fundamentais",
+      "Constitucional",
+      10.1,
+      11,
+      "https://escutapolicial.com.br/aulas/constitucional/direitos-e-deveres-fundamentais/"
+    ],
+    [
+      "Princípios Básicos",
+      "Penal",
+      8.6,
+      9,
+      "https://escutapolicial.com.br/aulas/penal/principios-basicos-do-direito-penal/"
+    ],
+    [
+      "Aplicação da Lei Penal",
+      "Penal",
+      12.6,
+      13,
+      "https://escutapolicial.com.br/aulas/penal/aplicacao-da-lei-penal/"
+    ],
+    [
+      "Ação Penal",
+      "Proc. Penal",
+      12.9,
+      13,
+      "https://escutapolicial.com.br/aulas/processual-penal/acao-penal/"
+    ],
+    [
+      "Termo Circunstanciado de Ocorrência (Lei 9.099/1995)",
+      "Proc. Penal",
+      7.6,
+      8,
+      "https://escutapolicial.com.br/aulas/processual-penal/termo-circunstanciado-lei-9-099-1995/"
+    ],
+    [
+      "Documentos e Identificação · Leis 5.553/1968 e 12.037/2009",
+      "Leg. Especial",
+      15,
+      15,
+      "https://escutapolicial.com.br/aulas/legislacao-especial/documentos-e-identificacao-criminal-leis-5-553-1968-e-12-037-2009/"
+    ],
+    [
+      "Estatuto da Criança e do Adolescente",
+      "Leg. Especial",
+      15.5,
+      16,
+      "https://escutapolicial.com.br/aulas/legislacao-especial/estatuto-da-crianca-e-do-adolescente/"
+    ],
+    [
+      "Direitos Humanos na CF · Declaração Universal",
+      "Dir. Humanos",
+      17.2,
+      18,
+      "https://escutapolicial.com.br/aulas/direitos-humanos/direitos-humanos-na-cf-e-declaracao-universal/"
+    ],
+    [
+      "Convenção Americana sobre Direitos Humanos I · Direitos e Garantias",
+      "Dir. Humanos",
+      18.8,
+      19,
+      "https://escutapolicial.com.br/aulas/direitos-humanos/convencao-americana-de-direitos-humanos-dec-678-1992/"
+    ],
+    [
+      "Evolução da Administração Pública e Reforma do Estado",
+      "Administração",
+      14.3,
+      15,
+      "https://escutapolicial.com.br/aulas/nocoes-administracao/evolucao-da-administracao-publica-e-reforma-do-estado/"
+    ],
+    [
+      "Educação, Treinamento e Desenvolvimento · Corporativa e EAD",
+      "Administração",
+      10.7,
+      11,
+      "https://escutapolicial.com.br/aulas/nocoes-administracao/educacao-treinamento-e-desenvolvimento-corporativa-e-ead/"
+    ],
+    [
+      "Arquivística · Princípios e Conceitos",
+      "Arquivologia",
+      12.7,
+      13,
+      "https://escutapolicial.com.br/aulas/arquivologia/arquivistica-principios-e-conceitos/"
+    ],
+    [
+      "Gestão de Documentos · Protocolo, Classificação e Temporalidade",
+      "Arquivologia",
+      21.3,
+      22,
+      "https://escutapolicial.com.br/aulas/arquivologia/gestao-de-documentos-protocolo-classificacao-e-temporalidade/"
+    ],
+    [
+      "Estrutura Regimental Vigente do MJSP e a Posição da PRF (Decreto 11.348/2023)",
+      "Leg. PRF",
+      13.7,
+      14,
+      "https://escutapolicial.com.br/aulas/legislacao-prf/estrutura-regimental-vigente-do-mjsp-e-a-posicao-da-prf-decreto-11-348/"
+    ]
+  ]
+}

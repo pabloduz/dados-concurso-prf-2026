@@ -1,0 +1,83 @@
+{
+  "dataset": "Dias entre a portaria de autorização e o edital em concursos policiais federais",
+  "url": "https://escutapolicial.com.br/dados/autorizacao-ate-edital-concursos-policiais/",
+  "atualizadoEm": "2026-12-09",
+  "licenca": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
+  "citacao": "Escuta Policial - PRF em Números. \"Dias entre a portaria de autorização e o edital em concursos policiais federais\". Disponível em: https://escutapolicial.com.br/dados/autorizacao-ate-edital-concursos-policiais/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
+  "fontes": [
+    "Decreto nº 9.739, de 28 de março de 2019, art. 40 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D9739.htm",
+    "Edital nº 1/2021 da PRF (Cebraspe, consultado em 09/12/2026): https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF",
+    "Edital nº 1 - DGP/PF, de 15 de janeiro de 2021, com a Portaria nº 14.358 (gov.br, consultado em 09/12/2026): https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/edital/carreira-policial-2021-4/editais/edital-no-1-dgp-pf-15-01-21.pdf",
+    "Edital nº 1/2025 da PF, com a Portaria nº 19.026-DG/PF (gov.br, consultado em 09/12/2026): https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/edital/carreira-policial-2025/editais/edital-no-1_2025-dgp-pf.pdf",
+    "Edital nº 1/2020 do Depen, com a Portaria nº 675 do Ministério da Economia (gov.br, consultado em 09/12/2026): https://www.gov.br/senappen/pt-br/acesso-a-informacao/servidores/concursos-publicos/arquivos/edital-concurso-depen-2020.pdf/@@download/file",
+    "Portaria SEDGG/ME nº 25.412 (DOU de 24/12/2020) e Portaria MP nº 236 (DOU de 27/07/2018), conforme a base content/dados/concursos-prf-historico.json do Escuta Policial"
+  ],
+  "colunas": [
+    "orgao",
+    "ciclo",
+    "portaria_autorizacao",
+    "data_autorizacao",
+    "edital",
+    "data_edital",
+    "vagas",
+    "dias_autorizacao_edital",
+    "base_das_datas"
+  ],
+  "linhas": [
+    [
+      "PRF",
+      "2018/19",
+      "Portaria MP nº 236, de 25/07/2018, publicada no DOU em 27/07/2018 (teto de 180 dias para o edital)",
+      "2018-07-27",
+      "Edital de abertura publicado em 28/11/2018 (Cebraspe)",
+      "2018-11-28",
+      500,
+      124,
+      "DOU (concursos-prf-historico.json)"
+    ],
+    [
+      "Depen/PPF",
+      "2020",
+      "Portaria nº 675 do Ministério da Economia",
+      "2019-12-30",
+      "Edital nº 1 - Depen",
+      "2020-05-05",
+      309,
+      127,
+      "data do ato (a imprensa dá o DOU como 31/12/2019 ou 01/01/2020; o intervalo muda em até 2 dias). Edital: publicação no DOU (Edição 84, Seção 3, p. 65; edital datado de 04/05/2020)"
+    ],
+    [
+      "PF",
+      "2021",
+      "Portaria nº 14.358, de 09/12/2020, do Diretor-Geral da PF",
+      "2020-12-11",
+      "Edital nº 1 - DGP/PF, de 15/01/2021",
+      "2021-01-15",
+      1500,
+      35,
+      "publicação no DOU nº 237, de 11/12/2020. O edital cita também a Portaria SEDGG/ME nº 25.634, de 31/12/2020; nessa data-base o intervalo seria de 15 dias. Edital: data do edital e do DOU"
+    ],
+    [
+      "PRF",
+      "2021",
+      "Portaria SEDGG/ME nº 25.412, de 23/12/2020, publicada no DOU em 24/12/2020",
+      "2020-12-24",
+      "Edital nº 1 — PRF, de 2021 (Cebraspe), publicado em 19/01/2021",
+      "2021-01-19",
+      1500,
+      26,
+      "DOU (concursos-prf-historico.json)"
+    ],
+    [
+      "PF",
+      "2025",
+      "Portaria nº 19.026-DG/PF, de 13/02/2025",
+      "2025-02-14",
+      "Edital nº 1 - PF - Policial, de 20/05/2025",
+      "2025-05-21",
+      1000,
+      96,
+      "publicação no DOU nº 32. Edital: publicação no DOU (Edição 94, Seção 3, p. 113)"
+    ]
+  ]
+}

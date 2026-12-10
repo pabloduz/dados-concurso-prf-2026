@@ -1,0 +1,17 @@
+marco_ou_cargo,valor,fonte_ou_nivel
+Edição (assinatura da MP),03/12/2026,"Texto da MP no Planalto: Brasília, 3 de dezembro de 2026"
+Publicação no DOU,04/12/2026 (republicada em 07/12/2026),"Planalto: ""publicado no DOU de 4.12.2026 e republicado em 7.12.2026""; entrou em vigor na publicação (art. 17)"
+Prazo para emendas,04/12/2026 a 10/12/2026 (7 dias),"Congresso Nacional, ficha da MPV 1405/2026"
+Início do sobrestamento da pauta (regime de urgência),28/02/2027,"CF, art. 62, § 6º (45 dias da publicação); data informada pelo Congresso Nacional"
+Fim da vigência inicial (60 dias),14/03/2027,"CF, art. 62, §§ 3º e 4º: o prazo é suspenso no recesso parlamentar"
+Fim da vigência se prorrogada (+60 dias),13/05/2027,"CF, art. 62, § 7º: prorrogação única, se a votação não terminar nas duas Casas"
+Perda de eficácia,Se não for convertida em lei até o fim do prazo,"CF, art. 62, § 3º: perde eficácia desde a edição; o Congresso disciplina as relações por decreto legislativo"
+Polícia Rodoviária Federal: Policial Rodoviário Federal,1000,Superior
+Polícia Federal: Agente de Polícia Federal,290,Superior
+Polícia Federal: Delegado de Polícia Federal,35,Superior
+Polícia Federal: Escrivão de Polícia Federal,100,Superior
+Polícia Federal: Papiloscopista Policial Federal,10,Superior
+Polícia Federal: Perito Criminal Federal,165,Superior
+Polícia Penal Federal: Policial Penal Federal,400,Superior
+Polícia Penal Federal: Especialista Federal em Assistência à Execução Penal,100,Superior
+Comissionados executivos criados (CCE),1000,"Anexo da MP, parte b"

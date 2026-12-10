@@ -1,0 +1,29 @@
+{
+  "dataset": "Termômetro do Edital PF - índice diário de aquecimento (0-100)",
+  "url": "https://escutapolicial.com.br/dados/termometro-edital-pf/",
+  "atualizadoEm": "2026-12-09",
+  "licenca": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
+  "citacao": "Escuta Policial - PRF em Números. \"Termômetro do Edital PF - índice diário de aquecimento (0-100)\". Disponível em: https://escutapolicial.com.br/dados/termometro-edital-pf/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
+  "fontes": [
+    "Medida Provisória nº 1.405, de 3 de dezembro de 2026 (DOU de 04/12/2026, Anexo, alínea b: cargos criados da Carreira Policial Federal): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm",
+    "Polícia Federal, concursos (Edital nº 45/2026 - PF - Policial, homologação do concurso de 2025, DOU nº 166 de 02/09/2026): https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos",
+    "Ministério da Gestão e da Inovação (MGI), rito de solicitação e autorização de concursos: https://www.gov.br/servidor/pt-br/acesso-a-informacao/faq/concursos_publicos/solicitacao-para-autorizacao-de-concursos/",
+    "Fase oficial do concurso: declarada no arquivo de marcos e só muda com ato publicado no Diário Oficial da União",
+    "Notícias: Radar do Escuta Policial (escutapolicial.com.br/radar), coleta automatizada de fontes públicas, filtrada por “Polícia Federal” ou “concurso PF”",
+    "Fórmula pública documentada nesta página - índice determinístico, sem IA no cálculo do número"
+  ],
+  "colunas": [
+    "data",
+    "score",
+    "fase_oficial",
+    "noticias_30d"
+  ],
+  "linhas": [
+    [
+      "2026-12-09",
+      26,
+      "pre-edital",
+      0
+    ]
+  ]
+}
