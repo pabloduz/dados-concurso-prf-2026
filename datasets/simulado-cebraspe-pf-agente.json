@@ -1,0 +1,41 @@
+{
+  "dataset": "Simulado Cebraspe para Agente da Polícia Federal (Certo ou Errado) — 15, 30 ou 60 itens",
+  "url": "https://escutapolicial.com.br/dados/simulado-cebraspe-pf-agente/",
+  "atualizadoEm": "2026-12-06",
+  "licenca": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
+  "citacao": "Escuta Policial - PRF em Números. \"Simulado Cebraspe para Agente da Polícia Federal (Certo ou Errado) — 15, 30 ou 60 itens\". Disponível em: https://escutapolicial.com.br/dados/simulado-cebraspe-pf-agente/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
+  "fontes": [
+    "Edital nº 1/2025 da Polícia Federal (Cebraspe): https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/Ed_1_PF_25_Abertura.html",
+    "Catálogo de aulas em áudio de Agente da PF (Escuta Policial): /aulas/pf/"
+  ],
+  "colunas": [
+    "disciplina",
+    "itens_no_banco",
+    "aulas_com_itens",
+    "itens_por_modo",
+    "fonte"
+  ],
+  "linhas": [
+    [
+      "Legislação Especial",
+      "159 itens",
+      "53 aulas",
+      "8 no Blitz · 30 no modo Legislação Especial · 30 na Meia bateria",
+      "Banco de treino das aulas em áudio de Agente da PF (Escuta Policial)"
+    ],
+    [
+      "Contabilidade",
+      "261 itens",
+      "87 aulas",
+      "7 no Blitz · 30 na Meia bateria",
+      "Banco de treino das aulas em áudio de Agente da PF (Escuta Policial)"
+    ],
+    [
+      "Total do banco",
+      "420 itens",
+      "140 aulas",
+      "Blitz 15 · Legislação Especial 30 · Meia bateria 60",
+      "Banco de treino das aulas em áudio de Agente da PF (Escuta Policial)"
+    ]
+  ]
+}

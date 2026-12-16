@@ -1,9 +1,9 @@
 {
-  "dataset": "Simulado Cebraspe PRF (Certo ou Errado) — 15 Itens e Regra +1/−1/0",
+  "dataset": "Simulado Cebraspe PRF (Certo ou Errado) — Blitz 15, Bloco II 30 e Meia-Prova 60",
   "url": "https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/",
   "atualizadoEm": "2026-12-06",
   "licenca": "CC BY 4.0 - https://creativecommons.org/licenses/by/4.0/",
-  "citacao": "Escuta Policial - PRF em Números. \"Simulado Cebraspe PRF (Certo ou Errado) — 15 Itens e Regra +1/−1/0\". Disponível em: https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
+  "citacao": "Escuta Policial - PRF em Números. \"Simulado Cebraspe PRF (Certo ou Errado) — Blitz 15, Bloco II 30 e Meia-Prova 60\". Disponível em: https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/. Dados compilados de fontes oficiais (DOU, Cebraspe/CESPE). Licença CC BY 4.0.",
   "fontes": [
     "Edital nº 1 — PRF, de 18 de janeiro de 2021 (Cebraspe — regra +1/−1/0 no subitem 9.12.2 e mínimos no 9.12.4): https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF",
     "Edital Concurso PRF nº 11/2021 (corte de 73,00 pontos na ampla concorrência para discursiva): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/ED_11_PRF_2021_FINAL_OBJETIVA_PROV_DISCURSIVA.PDF",

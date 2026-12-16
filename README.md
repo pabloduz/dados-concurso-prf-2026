@@ -2,7 +2,7 @@
 
 > Fatos do concurso da PRF compilados de **fontes primárias** (Diário Oficial da União, editais e PDFs oficiais do Cebraspe/CESPE) e atualizados automaticamente: um robô do [Escuta Policial](https://escutapolicial.com.br/dados/) lê o DOU a cada ~20 minutos e este repositório é espelhado a cada varredura do Radar (5x por dia).
 
-**🌡️ Termômetro do Edital PRF em 12/12/2026: `54/100` - aquecendo forte** · fase oficial: pre-edital · [metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/)
+**🌡️ Termômetro do Edital PRF em 16/12/2026: `54/100` - aquecendo forte** · fase oficial: pre-edital · [metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/)
 
 - **Licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)**: copie, republique e adapte (inclusive comercialmente), **citando "Escuta Policial" com link** para https://escutapolicial.com.br/dados/.
 - Nenhum número entra sem ato oficial: célula sem fonte fica vazia - preferimos a lacuna ao chute.
@@ -31,7 +31,8 @@
 | Fiscalização da PRF: pessoas, veículos e testes de alcoolemia, 2011-2025 | [CSV](datasets/fiscalizacao-prf-numeros.csv) · [JSON](datasets/fiscalizacao-prf-numeros.json) | [escutapolicial.com.br/dados/fiscalizacao-prf-numeros/](https://escutapolicial.com.br/dados/fiscalizacao-prf-numeros/) |
 | Convocações e Excedentes PRF — Simulador de Chamadas e Turmas do CFP | [CSV](datasets/convocacoes-e-excedentes-prf.csv) · [JSON](datasets/convocacoes-e-excedentes-prf.json) | [escutapolicial.com.br/dados/convocacoes-e-excedentes-prf/](https://escutapolicial.com.br/dados/convocacoes-e-excedentes-prf/) |
 | Prova Discursiva PRF (Cebraspe) — Calculadora de Nota de Redação e Erros | [CSV](datasets/calculadora-discursiva-prf.csv) · [JSON](datasets/calculadora-discursiva-prf.json) | [escutapolicial.com.br/dados/calculadora-discursiva-prf/](https://escutapolicial.com.br/dados/calculadora-discursiva-prf/) |
-| Simulado Cebraspe PRF (Certo ou Errado) — 15 Itens e Regra +1/−1/0 | [CSV](datasets/simulado-cebraspe-prf-certo-errado.csv) · [JSON](datasets/simulado-cebraspe-prf-certo-errado.json) | [escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/](https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/) |
+| Simulado Cebraspe PRF (Certo ou Errado) — Blitz 15, Bloco II 30 e Meia-Prova 60 | [CSV](datasets/simulado-cebraspe-prf-certo-errado.csv) · [JSON](datasets/simulado-cebraspe-prf-certo-errado.json) | [escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/](https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/) |
+| Simulado Cebraspe para Agente da Polícia Federal (Certo ou Errado) — 15, 30 ou 60 itens | [CSV](datasets/simulado-cebraspe-pf-agente.csv) · [JSON](datasets/simulado-cebraspe-pf-agente.json) | [escutapolicial.com.br/dados/simulado-cebraspe-pf-agente/](https://escutapolicial.com.br/dados/simulado-cebraspe-pf-agente/) |
 | Art. 144 da Constituição antes e depois da EC 142/2026 | [CSV](datasets/ec-142-art-144-antes-e-depois.csv) · [JSON](datasets/ec-142-art-144-antes-e-depois.json) | [escutapolicial.com.br/dados/ec-142-art-144-antes-e-depois/](https://escutapolicial.com.br/dados/ec-142-art-144-antes-e-depois/) |
 | MP 1.405/2026: tramitação, prazos e cargos criados | [CSV](datasets/mp-1405-tramitacao.csv) · [JSON](datasets/mp-1405-tramitacao.json) | [escutapolicial.com.br/dados/mp-1405-tramitacao/](https://escutapolicial.com.br/dados/mp-1405-tramitacao/) |
 | PRF x PF x Polícia Penal Federal: comparativo de cargos, salário e etapas | [CSV](datasets/prf-x-pf-x-ppf.csv) · [JSON](datasets/prf-x-pf-x-ppf.json) | [escutapolicial.com.br/dados/prf-x-pf-x-ppf/](https://escutapolicial.com.br/dados/prf-x-pf-x-ppf/) |
@@ -170,6 +171,10 @@ A prova da PRF 2021 teve 120 itens: Trânsito com 30 (25%) e Português com 18 (
 
 | data | score | fase_oficial | noticias_30d |
 | --- | --- | --- | --- |
+| 2026-12-16 | 54 | pre-edital | 7 |
+| 2026-12-15 | 54 | pre-edital | 7 |
+| 2026-12-14 | 54 | pre-edital | 7 |
+| 2026-12-13 | 54 | pre-edital | 7 |
 | 2026-12-12 | 54 | pre-edital | 7 |
 | 2026-12-11 | 55 | pre-edital | 8 |
 | 2026-12-10 | 57 | pre-edital | 9 |
@@ -180,10 +185,6 @@ A prova da PRF 2021 teve 120 itens: Trânsito com 30 (25%) e Português com 18 (
 | 2026-12-05 | 58 | pre-edital | 10 |
 | 2026-12-04 | 58 | pre-edital | 10 |
 | 2026-12-03 | 50 | pre-edital | 9 |
-| 2026-12-02 | 45 | pre-edital | 9 |
-| 2026-12-01 | 60 | pre-edital | 33 |
-| 2026-11-30 | 60 | pre-edital | 33 |
-| 2026-11-29 | 58 | pre-edital | 30 |
 
 *Últimos 14 dias - a série completa, um ponto por dia (calendário de Brasília), está no [CSV](datasets/termometro-edital-prf.csv)/[JSON](datasets/termometro-edital-prf.json). Fórmula pública e determinística na [página da metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/).*
 
@@ -626,9 +627,9 @@ Calcule sua nota líquida na redação da PRF com a fórmula oficial do Cebraspe
 - Edital Concurso PRF nº 11, de 27 de maio de 2021 (resultado provisório na prova discursiva): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/ED_11_PRF_2021_FINAL_OBJETIVA_PROV_DISCURSIVA.PDF
 - Edital Concurso PRF nº 12, de 2021 (resultado final na prova discursiva e convocação para o TAF): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/ED_12_PRF_2021_FINAL_DISCURSIVA_CONV_TAF_FIP_MATRCULA.PDF
 
-## [Simulado Cebraspe PRF (Certo ou Errado) — 15 Itens e Regra +1/−1/0](https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/)
+## [Simulado Cebraspe PRF (Certo ou Errado) — Blitz 15, Bloco II 30 e Meia-Prova 60](https://escutapolicial.com.br/dados/simulado-cebraspe-prf-certo-errado/)
 
-Simulado interativo Certo ou Errado da PRF no padrão Cebraspe (+1/−1/0): 15 itens inéditos por bloco, modo Policial e Administrativo (Nível Médio · Sem TAF).
+Simulado Certo ou Errado da PRF no padrão Cebraspe (+1/−1/0) em 3 modos: Blitz 15 itens, Bloco II CTB 30 e Meia-Prova 60, com cronômetro e nota por disciplina.
 
 | bloco_ou_cargo | total_itens | minimo_eliminatorio | composicao_disciplinas | fonte_primaria |
 | --- | --- | --- | --- | --- |
@@ -644,6 +645,22 @@ Simulado interativo Certo ou Errado da PRF no padrão Cebraspe (+1/−1/0): 15 i
 - Edital nº 1 — PRF, de 18 de janeiro de 2021 (Cebraspe — regra +1/−1/0 no subitem 9.12.2 e mínimos no 9.12.4): https://cdn.cebraspe.org.br/concursos/PRF_21/arquivos/ED_1_PRF_2021_ABERTURA.PDF
 - Edital Concurso PRF nº 11/2021 (corte de 73,00 pontos na ampla concorrência para discursiva): https://cdn.cebraspe.org.br/concursos/prf_21/arquivos/ED_11_PRF_2021_FINAL_OBJETIVA_PROV_DISCURSIVA.PDF
 - Edital nº 01/2014-PRF (Agente Administrativo — Nível Médio · Sem TAF, 60 questões): https://www.gov.br/mj/pt-br/assuntos/noticias/publicado-edital-para-concurso-da-policia-rodoviaria-federal/edital.pdf
+
+## [Simulado Cebraspe para Agente da Polícia Federal (Certo ou Errado) — 15, 30 ou 60 itens](https://escutapolicial.com.br/dados/simulado-cebraspe-pf-agente/)
+
+Simulado Certo ou Errado para Agente da PF no padrão Cebraspe: 15, 30 ou 60 itens de Legislação Especial e Contabilidade, com cronômetro e nota por disciplina.
+
+| disciplina | itens_no_banco | aulas_com_itens | itens_por_modo | fonte |
+| --- | --- | --- | --- | --- |
+| Legislação Especial | 159 itens | 53 aulas | 8 no Blitz · 30 no modo Legislação Especial · 30 na Meia bateria | Banco de treino das aulas em áudio de Agente da PF (Escuta Policial) |
+| Contabilidade | 261 itens | 87 aulas | 7 no Blitz · 30 na Meia bateria | Banco de treino das aulas em áudio de Agente da PF (Escuta Policial) |
+| Total do banco | 420 itens | 140 aulas | Blitz 15 · Legislação Especial 30 · Meia bateria 60 | Banco de treino das aulas em áudio de Agente da PF (Escuta Policial) |
+
+
+**Fontes primárias:**
+
+- Edital nº 1/2025 da Polícia Federal (Cebraspe): https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/Ed_1_PF_25_Abertura.html
+- Catálogo de aulas em áudio de Agente da PF (Escuta Policial): /aulas/pf/
 
 ## [Art. 144 da Constituição antes e depois da EC 142/2026](https://escutapolicial.com.br/dados/ec-142-art-144-antes-e-depois/)
 
@@ -700,6 +717,10 @@ A MP 1.405/2026 foi aprovada? Prazos até 14/03/2027, cargos criados por órgão
 | Polícia Penal Federal: Policial Penal Federal | 400 | Superior |
 | Polícia Penal Federal: Especialista Federal em Assistência à Execução Penal | 100 | Superior |
 | Comissionados executivos criados (CCE) | 1000 | Anexo da MP, parte b |
+| Cargo vago transformado: Agente Administrativo | 400 | Anexo da MP, parte a (6,9% dos 5.783) |
+| Cargo vago transformado: Médico | 5383 | Anexo da MP, parte a (93,1% dos 5.783) |
+| Emendas apresentadas à MP | 103 | Congresso Nacional, coleta de 11/12/2026 |
+| Emendas que citam a PRF | 4 | Congresso Nacional, coleta de 11/12/2026 |
 
 
 **Fontes primárias:**
@@ -957,6 +978,10 @@ Série mensal oficial PEP/MGI (SIAPE) com 499 cargos vagos de Policial e 276 de 
 | 2026-12-10 | 26 | pre-edital | 0 |
 | 2026-12-11 | 26 | pre-edital | 0 |
 | 2026-12-12 | 26 | pre-edital | 0 |
+| 2026-12-13 | 26 | pre-edital | 0 |
+| 2026-12-14 | 26 | pre-edital | 0 |
+| 2026-12-15 | 26 | pre-edital | 0 |
+| 2026-12-16 | 26 | pre-edital | 0 |
 
 
 **Fontes primárias:**
@@ -978,6 +1003,10 @@ Série mensal oficial PEP/MGI (SIAPE) com 499 cargos vagos de Policial e 276 de 
 | 2026-12-10 | 32 | pre-edital | 1 |
 | 2026-12-11 | 32 | pre-edital | 1 |
 | 2026-12-12 | 32 | pre-edital | 1 |
+| 2026-12-13 | 31 | pre-edital | 0 |
+| 2026-12-14 | 31 | pre-edital | 0 |
+| 2026-12-15 | 31 | pre-edital | 0 |
+| 2026-12-16 | 31 | pre-edital | 0 |
 
 
 **Fontes primárias:**
@@ -992,7 +1021,7 @@ Série mensal oficial PEP/MGI (SIAPE) com 499 cargos vagos de Policial e 276 de 
 
 ## [Quem as IAs citam para estudar para a PRF (monitor mensal)](https://escutapolicial.com.br/dados/presenca-ia/)
 
-Quais marcas as IAs citam para quem quer estudar para a PRF? Monitor mensal, 5 marcas e painel de 14 perguntas. Baseline atual pendente; a rodada histórica incompatível foi preservada.
+Quais marcas as IAs citam para quem quer estudar para a PRF? Monitor mensal, 7 marcas e painel de 14 perguntas. Baseline atual pendente; a rodada histórica incompatível foi preservada.
 
 | data | marca | perguntas_em_que_aparece | total_perguntas | share_of_voice_pct | com_url_citada |
 | --- | --- | --- | --- | --- | --- |
