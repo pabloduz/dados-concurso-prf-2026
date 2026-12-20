@@ -2,7 +2,7 @@
 
 > Fatos do concurso da PRF compilados de **fontes primárias** (Diário Oficial da União, editais e PDFs oficiais do Cebraspe/CESPE) e atualizados automaticamente: um robô do [Escuta Policial](https://escutapolicial.com.br/dados/) lê o DOU a cada ~20 minutos e este repositório é espelhado a cada varredura do Radar (5x por dia).
 
-**🌡️ Termômetro do Edital PRF em 17/12/2026: `54/100` - aquecendo forte** · fase oficial: pre-edital · [metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/)
+**🌡️ Termômetro do Edital PRF em 20/12/2026: `54/100` - aquecendo forte** · fase oficial: pre-edital · [metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/)
 
 - **Licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pt-br)**: copie, republique e adapte (inclusive comercialmente), **citando "Escuta Policial" com link** para https://escutapolicial.com.br/dados/.
 - Nenhum número entra sem ato oficial: célula sem fonte fica vazia - preferimos a lacuna ao chute.
@@ -171,6 +171,9 @@ A prova da PRF 2021 teve 120 itens: Trânsito com 30 (25%) e Português com 18 (
 
 | data | score | fase_oficial | noticias_30d |
 | --- | --- | --- | --- |
+| 2026-12-20 | 54 | pre-edital | 7 |
+| 2026-12-19 | 54 | pre-edital | 7 |
+| 2026-12-18 | 54 | pre-edital | 7 |
 | 2026-12-17 | 54 | pre-edital | 7 |
 | 2026-12-16 | 54 | pre-edital | 7 |
 | 2026-12-15 | 54 | pre-edital | 7 |
@@ -182,9 +185,6 @@ A prova da PRF 2021 teve 120 itens: Trânsito com 30 (25%) e Português com 18 (
 | 2026-12-09 | 55 | pre-edital | 8 |
 | 2026-12-08 | 55 | pre-edital | 8 |
 | 2026-12-07 | 55 | pre-edital | 8 |
-| 2026-12-06 | 56 | pre-edital | 9 |
-| 2026-12-05 | 58 | pre-edital | 10 |
-| 2026-12-04 | 58 | pre-edital | 10 |
 
 *Últimos 14 dias - a série completa, um ponto por dia (calendário de Brasília), está no [CSV](datasets/termometro-edital-prf.csv)/[JSON](datasets/termometro-edital-prf.json). Fórmula pública e determinística na [página da metodologia](https://escutapolicial.com.br/dados/termometro-edital-prf/).*
 
@@ -719,14 +719,14 @@ A MP 1.405/2026 foi aprovada? Prazos até 14/03/2027, cargos criados por órgão
 | Comissionados executivos criados (CCE) | 1000 | Anexo da MP, parte b |
 | Cargo vago transformado: Agente Administrativo | 400 | Anexo da MP, parte a (6,9% dos 5.783) |
 | Cargo vago transformado: Médico | 5383 | Anexo da MP, parte a (93,1% dos 5.783) |
-| Emendas apresentadas à MP | 103 | Congresso Nacional, coleta de 11/12/2026 |
-| Emendas que citam a PRF | 4 | Congresso Nacional, coleta de 11/12/2026 |
+| Emendas apresentadas à MP | 103 | Congresso Nacional, coleta de 04/12/2026 |
+| Emendas que citam a PRF | 4 | Congresso Nacional, coleta de 04/12/2026 |
 
 
 **Fontes primárias:**
 
 - Medida Provisória nº 1.405, de 3 de dezembro de 2026 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm
-- Congresso Nacional, ficha de tramitação da MPV 1405/2026 (coleta de 11/12/2026; consultado em 09/12/2026): https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176732
+- Congresso Nacional, ficha de tramitação da MPV 1405/2026 (coleta de 04/12/2026; consultado em 09/12/2026): https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176732
 - Constituição Federal, art. 62 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 - Decreto nº 9.739, de 28 de março de 2019, art. 40 (Planalto, consultado em 09/12/2026): https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/D9739.htm
 - Câmara dos Deputados, ficha de tramitação da MPV 1405/2026 (consultado em 09/12/2026): https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662264
@@ -983,6 +983,9 @@ Série mensal oficial PEP/MGI (SIAPE) com 499 cargos vagos de Policial e 276 de 
 | 2026-12-15 | 26 | pre-edital | 0 |
 | 2026-12-16 | 26 | pre-edital | 0 |
 | 2026-12-17 | 26 | pre-edital | 0 |
+| 2026-12-18 | 26 | pre-edital | 0 |
+| 2026-12-19 | 26 | pre-edital | 0 |
+| 2026-12-20 | 26 | pre-edital | 0 |
 
 
 **Fontes primárias:**
@@ -1009,6 +1012,9 @@ Série mensal oficial PEP/MGI (SIAPE) com 499 cargos vagos de Policial e 276 de 
 | 2026-12-15 | 31 | pre-edital | 0 |
 | 2026-12-16 | 31 | pre-edital | 0 |
 | 2026-12-17 | 32 | pre-edital | 1 |
+| 2026-12-18 | 32 | pre-edital | 1 |
+| 2026-12-19 | 32 | pre-edital | 1 |
+| 2026-12-20 | 32 | pre-edital | 1 |
 
 
 **Fontes primárias:**
